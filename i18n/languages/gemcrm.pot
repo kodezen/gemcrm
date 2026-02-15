@@ -1,0 +1,3283 @@
+# Copyright (C) 2026 kodezen
+# This file is distributed under the GPL-3.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: GemCRM 0.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/gemcrm\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-02-03T15:41:58+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.10.0\n"
+"X-Domain: gemcrm\n"
+
+#. Plugin Name of the plugin
+#: gemcrm.php
+#: includes/admin-dashboard.php:30
+#: includes/admin-dashboard.php:37
+#: assets/build/backend.0.0.1.js:1
+msgid "GemCRM"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: gemcrm.php
+msgid "https://gemcrm.net/"
+msgstr ""
+
+#. Description of the plugin
+#: gemcrm.php
+msgid "GemCRM is a lightweight CRM solution designed to simplify customer relationship management with intuitive tools for tracking leads, contacts, and sales."
+msgstr ""
+
+#. Author of the plugin
+#: gemcrm.php
+msgid "kodezen"
+msgstr ""
+
+#. Author URI of the plugin
+#: gemcrm.php
+msgid "http://kodezen.com/"
+msgstr ""
+
+#. translators: %s: Missing Plugin Name.
+#: includes/action-queue.php:19
+msgid "%s plugin is required."
+msgstr ""
+
+#. translators: %s: Missing Plugin Name.
+#: includes/action-queue.php:19
+msgid "Action Scheduler"
+msgstr ""
+
+#: includes/action-queue.php:38
+msgid "Cloning is forbidden."
+msgstr ""
+
+#: includes/action-queue.php:45
+msgid "Unserializing instances of this class is forbidden."
+msgstr ""
+
+#: includes/admin-dashboard.php:90
+#: assets/build/backend.0.0.1.js:1
+msgid "Dashboard"
+msgstr ""
+
+#: includes/admin-dashboard.php:95
+#: assets/build/backend.0.0.1.js:1
+#: assets/build/backend.0.0.1.js:4
+msgid "Contacts"
+msgstr ""
+
+#: includes/admin-dashboard.php:100
+msgid "All Contacts"
+msgstr ""
+
+#: includes/admin-dashboard.php:109
+#: assets/build/backend.0.0.1.js:1
+#: assets/build/backend.0.0.1.js:4
+msgid "Lists"
+msgstr ""
+
+#: includes/admin-dashboard.php:113
+#: assets/build/backend.0.0.1.js:1
+#: assets/build/backend.0.0.1.js:4
+msgid "Tags"
+msgstr ""
+
+#: includes/admin-dashboard.php:120
+#: assets/build/backend.0.0.1.js:1
+msgid "Campaigns"
+msgstr ""
+
+#: includes/admin-dashboard.php:125
+msgid "All Campaign"
+msgstr ""
+
+#: includes/admin-dashboard.php:129
+#: assets/build/backend.0.0.1.js:1
+msgid "Recurring Campaign"
+msgstr ""
+
+#: includes/admin-dashboard.php:133
+#: assets/build/backend.0.0.1.js:1
+#: assets/build/backend.0.0.1.js:4
+msgid "Email Sequences"
+msgstr ""
+
+#: includes/admin-dashboard.php:137
+#: includes/register-post-type.php:26
+#: assets/build/backend.0.0.1.js:4
+msgid "Email Templates"
+msgstr ""
+
+#: includes/admin-dashboard.php:144
+msgid "Automations"
+msgstr ""
+
+#: includes/admin-dashboard.php:150
+#: assets/build/backend.0.0.1.js:4
+msgid "Settings"
+msgstr ""
+
+#: includes/api/campaign.php:178
+#: includes/api/company.php:102
+#: includes/api/contact.php:111
+#: includes/api/label.php:102
+#: includes/api/list-controller.php:102
+#: includes/api/tag.php:102
+#: includes/database/models/campaign-log.php:119
+#: includes/database/models/campaign.php:312
+#: includes/database/models/campaign.php:345
+#: includes/database/models/campaign/contact-email-sender.php:19
+#: includes/database/models/company.php:168
+#: includes/database/models/contact.php:240
+#: includes/database/models/contact.php:939
+#: includes/database/models/label-base.php:195
+#: includes/database/models/url.php:93
+#: includes/database/models/url.php:110
+msgid "Record not found."
+msgstr ""
+
+#: includes/api/campaign.php:200
+#: includes/api/company.php:124
+#: includes/api/contact.php:133
+#: includes/api/label.php:124
+#: includes/api/list-controller.php:124
+#: includes/api/tag.php:124
+msgid "Record not updated."
+msgstr ""
+
+#: includes/api/campaign.php:216
+#: includes/api/company.php:140
+#: includes/api/contact.php:149
+#: includes/api/label.php:140
+#: includes/api/list-controller.php:140
+#: includes/api/tag.php:140
+msgid "Record is deleted."
+msgstr ""
+
+#: includes/api/campaign.php:222
+#: includes/api/company.php:146
+#: includes/api/contact.php:155
+#: includes/api/label.php:146
+#: includes/api/list-controller.php:146
+#: includes/api/tag.php:146
+msgid "Record is not deleted."
+msgstr ""
+
+#: includes/api/campaign.php:238
+msgid "Label is attached."
+msgstr ""
+
+#: includes/api/campaign.php:254
+msgid "Label is detached."
+msgstr ""
+
+#: includes/api/import.php:53
+msgid "Invalid class parameter"
+msgstr ""
+
+#: includes/api/import.php:60
+msgid "No file uploaded."
+msgstr ""
+
+#: includes/api/import.php:68
+msgid "Invalid file type. Expected text/csv."
+msgstr ""
+
+#: includes/api/import.php:72
+msgid "Invalid MIME type. Expected text/csv."
+msgstr ""
+
+#: includes/api/import.php:74
+msgid "Invalid MIME type. Expected application/json."
+msgstr ""
+
+#: includes/api/import.php:84
+msgid "Handler not found."
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:18
+#: includes/api/schema/company-schema.php:18
+#: includes/api/schema/contact-schema.php:18
+#: includes/api/schema/label-schema.php:18
+#: includes/api/schema/list-schema.php:18
+#: includes/api/schema/tag-schema.php:18
+msgid "Search column."
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:24
+#: includes/api/schema/company-schema.php:24
+#: includes/api/schema/contact-schema.php:24
+#: includes/api/schema/label-schema.php:24
+#: includes/api/schema/list-schema.php:24
+#: includes/api/schema/tag-schema.php:24
+msgid "Order by column."
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:30
+#: includes/api/schema/campaign-schema.php:111
+#: includes/api/schema/contact-schema.php:30
+msgid "Label IDs"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:44
+msgid "Status of the campaign, e.g., draft, pending"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:50
+msgid "Type of the campaign"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:56
+msgid "Title of the campaign"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:62
+msgid "Subject of the campaign email"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:68
+msgid "Pre-header text for the campaign email"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:74
+msgid "Scheduled date and time for sending the campaign"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:80
+msgid "Body content of the campaign"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:87
+msgid "List of tag IDs to include in the campaign"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:93
+msgid "List of list IDs to include in the campaign"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:99
+msgid "List of tag IDs to exclude from the campaign"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:105
+msgid "List of list IDs to exclude from the campaign"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:117
+msgid "Additional meta data for the campaign"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:122
+msgid "Enable A/B testing for the campaign"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:127
+msgid "A/B testing configurations"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:132
+msgid "Subject for A/B test"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:138
+msgid "Priority level for A/B test"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:145
+msgid "Set custom \"From\" and \"Reply-To\" addresses"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:150
+msgid "Custom \"From\" address information"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:155
+msgid "Custom \"From\" name"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:161
+msgid "Custom \"From\" email address"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:169
+msgid "Custom \"Reply-To\" address information"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:174
+msgid "Custom \"Reply-To\" name"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:180
+msgid "Custom \"Reply-To\" email address"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:189
+msgid "Enable UTM parameters for the campaign"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:194
+msgid "UTM parameters for tracking campaign performance"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:199
+msgid "UTM Source"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:205
+msgid "UTM Medium"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:211
+msgid "UTM Name"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:217
+msgid "UTM Term"
+msgstr ""
+
+#: includes/api/schema/campaign-schema.php:223
+msgid "UTM Content"
+msgstr ""
+
+#: includes/api/schema/common-schema.php:12
+msgid "Current page"
+msgstr ""
+
+#: includes/api/schema/common-schema.php:17
+msgid "Records per page"
+msgstr ""
+
+#: includes/api/schema/common-schema.php:22
+msgid "Search query string."
+msgstr ""
+
+#: includes/api/schema/common-schema.php:27
+msgid "Record status."
+msgstr ""
+
+#: includes/api/schema/common-schema.php:30
+msgid "Sort order (ascending or descending)."
+msgstr ""
+
+#: includes/api/schema/common-schema.php:39
+msgid "Order by."
+msgstr ""
+
+#: includes/api/schema/common-schema.php:44
+msgid "Export data"
+msgstr ""
+
+#: includes/api/schema/common-schema.php:49
+msgid "Select cols that need to export."
+msgstr ""
+
+#: includes/api/schema/company-schema.php:39
+msgid "Status of the company, e.g., draft, published"
+msgstr ""
+
+#: includes/api/schema/company-schema.php:44
+msgid "Name of the company"
+msgstr ""
+
+#: includes/api/schema/company-schema.php:49
+msgid "Email address of the company owner or contact"
+msgstr ""
+
+#: includes/api/schema/company-schema.php:54
+msgid "Phone number of the company"
+msgstr ""
+
+#: includes/api/schema/company-schema.php:59
+msgid "ID of the logo image"
+msgstr ""
+
+#: includes/api/schema/company-schema.php:64
+msgid "Company website URL"
+msgstr ""
+
+#: includes/api/schema/company-schema.php:69
+msgid "Name of the company owner"
+msgstr ""
+
+#: includes/api/schema/company-schema.php:74
+msgid "Type of business, e.g., startup, enterprise"
+msgstr ""
+
+#: includes/api/schema/company-schema.php:79
+msgid "Industry category of the company"
+msgstr ""
+
+#: includes/api/schema/company-schema.php:84
+msgid "Whether additional address info is provided"
+msgstr ""
+
+#: includes/api/schema/company-schema.php:89
+msgid "Whether custom data is added to the company profile"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:36
+msgid "Contact IDs"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:51
+msgid "Status of the contact, e.g., draft, published"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:59
+msgid "type of the contact, e.g., lead, customer"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:67
+msgid "First name of the user"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:75
+msgid "Last name of the user"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:83
+msgid "Phone number of the user"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:91
+msgid "Contact photo id"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:99
+msgid "Email address of the user"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:107
+msgid "Array of company IDs"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:115
+msgid "Array of tag IDs"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:123
+msgid "Array of list IDs"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:131
+msgid "Meta information for the user"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:136
+msgid "Whether the user has additional address info"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:144
+msgid "Address line 1"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:152
+msgid "Address line 2"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:160
+#: assets/build/backend.0.0.1.js:4
+msgid "City"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:168
+msgid "State or province"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:176
+msgid "ZIP or postal code"
+msgstr ""
+
+#: includes/api/schema/contact-schema.php:184
+msgid "Country name"
+msgstr ""
+
+#: includes/api/schema/label-schema.php:39
+msgid "Status of the label, e.g., draft, published"
+msgstr ""
+
+#: includes/api/schema/label-schema.php:44
+msgid "Title of the label"
+msgstr ""
+
+#: includes/api/schema/label-schema.php:49
+msgid "URL-friendly slug for the label"
+msgstr ""
+
+#: includes/api/schema/list-schema.php:39
+msgid "Status of the list, e.g., draft, published"
+msgstr ""
+
+#: includes/api/schema/list-schema.php:44
+msgid "Title of the list"
+msgstr ""
+
+#: includes/api/schema/list-schema.php:49
+msgid "URL-friendly slug for the list"
+msgstr ""
+
+#: includes/api/schema/list-schema.php:54
+msgid "Internal subtitle or tagline for the list"
+msgstr ""
+
+#: includes/api/schema/list-schema.php:59
+msgid "Whether to use global DO settings"
+msgstr ""
+
+#: includes/api/schema/list-schema.php:64
+msgid "Meta data for the list"
+msgstr ""
+
+#: includes/api/schema/list-schema.php:69
+msgid "Email-related meta data for the list"
+msgstr ""
+
+#: includes/api/schema/list-schema.php:74
+msgid "Subject of the list-related email"
+msgstr ""
+
+#: includes/api/schema/list-schema.php:79
+msgid "Pre-header for the list email"
+msgstr ""
+
+#: includes/api/schema/list-schema.php:84
+msgid "Body content of the list-related email"
+msgstr ""
+
+#: includes/api/schema/list-schema.php:89
+msgid "Email template identifier for the list"
+msgstr ""
+
+#: includes/api/schema/list-schema.php:94
+msgid "Message after email confirmation for the list"
+msgstr ""
+
+#: includes/api/schema/list-schema.php:99
+msgid "Redirect URL after email confirmation for the list"
+msgstr ""
+
+#: includes/api/schema/list-schema.php:104
+msgid "Confirmation message body for the list"
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:18
+msgid "General settings related to WordPress integration."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:22
+msgid "Sync WordPress users with the CRM system."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:27
+msgid "Delete CRM users when they are deleted from WordPress."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:32
+msgid "ad comment author in contact"
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:40
+msgid "The label for the subscription checkbox (e.g., \"Subscribe to newsletter\")."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:45
+msgid "Whether to auto-check the subscription checkbox."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:50
+msgid "Whether to hide the checkbox if the user is already subscribed."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:55
+msgid "Whether to send an email confirmation after subscription."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:62
+#: includes/api/schema/setting-schema.php:64
+msgid "Lists to which the user should be added after subscription."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:71
+#: includes/api/schema/setting-schema.php:73
+msgid "Tags to be applied to the user after subscription."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:77
+msgid "Settings related to adding comment authors as contacts."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:84
+msgid "Business-related settings."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:88
+msgid "The name of the business."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:93
+msgid "The business address."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:98
+msgid "Admin email address."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:105
+msgid "Email-related settings."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:112
+msgid "Name of the sender for the \"From\" field."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:118
+msgid "Email address to be used as the \"From\" address."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:123
+msgid "Sender details for emails."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:131
+msgid "Name of the person to reply to."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:137
+msgid "Email address to reply to."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:142
+msgid "Reply-to details for emails."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:147
+msgid "Max number of emails to send per second."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:152
+msgid "Max retry emails."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:157
+msgid "HTML content for the email footer."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:164
+msgid "Settings for additional fields in forms."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:168
+msgid "Whether additional fields are enabled."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:177
+msgid "Field name."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:182
+msgid "Field label (e.g., \"First Name\")."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:188
+msgid "Type of the field."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:195
+msgid "Options for the select field (only used if type === \"select\")."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:197
+msgid "Options for select fields."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:202
+msgid "Default value for the field."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:212
+msgid "Settings related to double opt-in email verification."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:216
+msgid "Subject line of the double opt-in email."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:221
+msgid "Pre-header text in the double opt-in email."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:226
+msgid "Body content of the double opt-in email."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:231
+msgid "Email template for the double opt-in email."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:240
+msgid "Action to perform after confirmation (\"show_message\" or \"redirect\")."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:245
+msgid "Content of the confirmation message or redirect URL."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:250
+msgid "redirect URL."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:254
+msgid "Settings after confirmation."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:262
+msgid "Use anonymous IP address for associated contacts."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:267
+msgid "Delete connected contacts if the user is deleted."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:272
+msgid "Include contact info when exporting data."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:277
+msgid "Enable one-click unsubscribe functionality."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:282
+msgid "Use Gravatar photo for the contact."
+msgstr ""
+
+#: includes/api/schema/setting-schema.php:286
+msgid "Compliance settings related to GDPR and privacy."
+msgstr ""
+
+#: includes/api/schema/tag-schema.php:39
+msgid "Status of the tag, e.g., draft, published"
+msgstr ""
+
+#: includes/api/schema/tag-schema.php:44
+msgid "Title of the tag"
+msgstr ""
+
+#: includes/api/schema/tag-schema.php:49
+msgid "URL-friendly slug for the tag"
+msgstr ""
+
+#: includes/api/schema/tag-schema.php:54
+msgid "Internal subtitle or tagline for the tag"
+msgstr ""
+
+#: includes/api/settings.php:113
+msgid "Settings is saved."
+msgstr ""
+
+#: includes/classes/addon/manager.php:84
+#: includes/classes/addon/manager.php:127
+msgid "Invalid addon key."
+msgstr ""
+
+#: includes/classes/addon/manager.php:90
+#: includes/classes/addon/manager.php:133
+msgid "Addon bootstrap class not found."
+msgstr ""
+
+#: includes/classes/addon/manager.php:94
+#: includes/classes/addon/manager.php:137
+msgid "Addon bootstrap class is invalid."
+msgstr ""
+
+#: includes/classes/addon/manager.php:99
+msgid "Addon is alredy activated."
+msgstr ""
+
+#: includes/classes/addon/manager.php:105
+msgid "Parent addon is not exists."
+msgstr ""
+
+#: includes/classes/addon/manager.php:109
+msgid "Parent addon is not activated."
+msgstr ""
+
+#: includes/classes/addon/manager.php:143
+msgid "Addon is alredy deactivated."
+msgstr ""
+
+#: includes/classes/email-sender.php:54
+msgid "To email is not provided."
+msgstr ""
+
+#. translators: %1$s: The item (e.g., username, title, etc.) whose length is too big.
+#: includes/classes/sanitizer.php:100
+msgid "%1$s length is bigger."
+msgstr ""
+
+#: includes/commands/email-send.php:41
+msgid "Waiting 5 seconds.."
+msgstr ""
+
+#: includes/database/models/campaign-log.php:90
+#: includes/database/models/campaign.php:398
+#: includes/database/models/company.php:215
+#: includes/database/models/contact.php:295
+#: includes/database/models/label-base.php:242
+#: includes/database/models/url.php:155
+msgid "The maximum value of per_page is 100."
+msgstr ""
+
+#: includes/database/models/campaign.php:329
+msgid "No scheduled campaign found."
+msgstr ""
+
+#: includes/database/models/campaign.php:401
+#: includes/database/models/company.php:218
+#: includes/database/models/contact.php:298
+#: includes/database/models/label-base.php:245
+msgid "Invalid search column."
+msgstr ""
+
+#: includes/database/models/campaign.php:404
+#: includes/database/models/campaign.php:686
+msgid "Invalid email_campaign status."
+msgstr ""
+
+#: includes/database/models/campaign.php:407
+#: includes/database/models/company.php:224
+#: includes/database/models/contact.php:304
+#: includes/database/models/label-base.php:251
+#: includes/database/models/url.php:159
+msgid "Invalid order direction."
+msgstr ""
+
+#: includes/database/models/campaign.php:410
+#: includes/database/models/company.php:227
+#: includes/database/models/contact.php:307
+#: includes/database/models/label-base.php:254
+#: includes/database/models/url.php:162
+msgid "Invalid order column."
+msgstr ""
+
+#: includes/database/models/campaign.php:453
+#: includes/database/models/company.php:303
+#: includes/database/models/contact.php:455
+#: includes/database/models/label-base.php:327
+msgid "Invalid status."
+msgstr ""
+
+#: includes/database/models/campaign.php:676
+msgid "Campaign title is required."
+msgstr ""
+
+#: includes/database/models/campaign.php:710
+#: includes/database/models/company.php:321
+#: includes/database/models/contact.php:490
+#: includes/database/models/label-base.php:340
+msgid "Invalid meta format."
+msgstr ""
+
+#: includes/database/models/campaign.php:765
+msgid "Could not create email_campaign."
+msgstr ""
+
+#: includes/database/models/campaign.php:811
+msgid "Could not find email_campaign."
+msgstr ""
+
+#: includes/database/models/campaign.php:850
+#: includes/database/models/company.php:393
+#: includes/database/models/contact.php:591
+#: includes/database/models/label-base.php:412
+msgid "Data can't be deleted."
+msgstr ""
+
+#: includes/database/models/campaign.php:979
+#: includes/database/models/campaign.php:1125
+#: includes/database/models/campaign.php:1147
+msgid "Invalid campaign/log id."
+msgstr ""
+
+#: includes/database/models/campaign.php:1084
+#: includes/database/models/contact.php:444
+msgid "Email field is required."
+msgstr ""
+
+#: includes/database/models/campaign.php:1117
+msgid "Invalid campaign/contact id."
+msgstr ""
+
+#: includes/database/models/campaign/sender.php:37
+msgid "Invalid campaign type."
+msgstr ""
+
+#: includes/database/models/campaign/sender.php:41
+msgid "Invalid campaign class."
+msgstr ""
+
+#: includes/database/models/campaign/sender.php:70
+msgid "Invalid campaign contact class."
+msgstr ""
+
+#: includes/database/models/campaign/sender.php:73
+msgid " contact loaded."
+msgstr ""
+
+#: includes/database/models/campaign/sender.php:87
+msgid "Campaign is Unscheduled."
+msgstr ""
+
+#: includes/database/models/campaign/sender.php:104
+msgid "loading contacts..."
+msgstr ""
+
+#: includes/database/models/campaign/sender.php:110
+msgid "Email send Completed"
+msgstr ""
+
+#: includes/database/models/campaign/sender.php:119
+msgid "is sent"
+msgstr ""
+
+#: includes/database/models/campaign/sender.php:122
+msgid "is not sent"
+msgstr ""
+
+#: includes/database/models/company.php:221
+msgid "Invalid company status."
+msgstr ""
+
+#: includes/database/models/company.php:254
+#: includes/database/models/contact.php:367
+#: includes/database/models/label-base.php:281
+msgid "Invalid export column."
+msgstr ""
+
+#: includes/database/models/company.php:307
+msgid "Company name is required."
+msgstr ""
+
+#: includes/database/models/company.php:338
+msgid "Could not create company."
+msgstr ""
+
+#: includes/database/models/company.php:366
+msgid "Could not find company."
+msgstr ""
+
+#: includes/database/models/contact.php:301
+msgid "Invalid contact status."
+msgstr ""
+
+#: includes/database/models/contact.php:450
+msgid "Invalid email address."
+msgstr ""
+
+#: includes/database/models/contact.php:462
+msgid "Invalid type."
+msgstr ""
+
+#: includes/database/models/contact.php:474
+#: includes/database/models/contact.php:481
+msgid "Email already exists."
+msgstr ""
+
+#: includes/database/models/contact.php:525
+msgid "Could not create contact."
+msgstr ""
+
+#: includes/database/models/contact.php:559
+msgid "Could not find contact."
+msgstr ""
+
+#: includes/database/models/contact.php:659
+#: includes/database/models/contact.php:728
+#: includes/database/models/contact.php:787
+msgid "Error."
+msgstr ""
+
+#: includes/database/models/contact.php:731
+#: includes/database/models/contact.php:790
+#: includes/database/models/contact.php:861
+msgid "Invalid Token."
+msgstr ""
+
+#: includes/database/models/contact.php:803
+#: includes/database/models/contact.php:874
+msgid "Invalid nonce."
+msgstr ""
+
+#: includes/database/models/label-base.php:248
+msgid "Invalid label status."
+msgstr ""
+
+#: includes/database/models/label-base.php:322
+msgid "Title is required."
+msgstr ""
+
+#: includes/database/models/label-base.php:357
+msgid "Could not create label."
+msgstr ""
+
+#: includes/database/models/label-base.php:385
+msgid "Could not find label."
+msgstr ""
+
+#: includes/database/models/label.php:35
+msgid "Label is not exists"
+msgstr ""
+
+#: includes/database/models/label.php:44
+msgid "Label already exists."
+msgstr ""
+
+#: includes/database/models/label.php:59
+msgid "Label is not attached yet."
+msgstr ""
+
+#: includes/database/utils/importable.php:71
+msgid "CSV is empty"
+msgstr ""
+
+#. translators: %s is column
+#: includes/database/utils/importable.php:78
+msgid "Invalid columns: %s"
+msgstr ""
+
+#: includes/database/utils/model.php:88
+msgid "Invalid prefix."
+msgstr ""
+
+#: includes/database/utils/model.php:100
+msgid "Invalid model."
+msgstr ""
+
+#. translators: %s is alias
+#: includes/database/utils/query-builder.php:29
+msgid "Invalid alias: %s"
+msgstr ""
+
+#. translators: %s is column
+#: includes/database/utils/query-builder.php:47
+msgid "Potentially unsafe column expression: %s"
+msgstr ""
+
+#. translators: %s is SQL Function
+#: includes/database/utils/query-builder.php:99
+msgid "Function not allowed: %s"
+msgstr ""
+
+#. translators: %s is column
+#: includes/database/utils/query-builder.php:131
+msgid "Invalid column expression: %s"
+msgstr ""
+
+#: includes/database/utils/query-builder.php:149
+msgid "Subquery in SELECT must define a FROM clause."
+msgstr ""
+
+#. translators: %s is join type
+#: includes/database/utils/query-builder.php:210
+#: includes/database/utils/query-builder.php:261
+msgid "Invalid JOIN type: %s"
+msgstr ""
+
+#: includes/database/utils/query-builder.php:218
+msgid "Invalid ON clause format."
+msgstr ""
+
+#. translators: %s is oparator
+#: includes/database/utils/query-builder.php:225
+msgid "Invalid ON clause operator: %s"
+msgstr ""
+
+#: includes/database/utils/query-builder.php:246
+msgid "Unsafe ON clause."
+msgstr ""
+
+#: includes/database/utils/query-builder.php:270
+msgid "Select clause is invalid in join"
+msgstr ""
+
+#: includes/database/utils/query-builder.php:273
+#: includes/database/utils/query-builder.php:276
+msgid "Join clause is invalid in join"
+msgstr ""
+
+#: includes/database/utils/query-builder.php:279
+msgid "group_by clause is invalid in join"
+msgstr ""
+
+#: includes/database/utils/query-builder.php:282
+msgid "order_by clause is invalid in join"
+msgstr ""
+
+#: includes/database/utils/query-builder.php:285
+msgid "limit clause is invalid in join"
+msgstr ""
+
+#: includes/database/utils/query-builder.php:288
+msgid "offset clause is invalid in join"
+msgstr ""
+
+#. translators: %s is oparator
+#: includes/database/utils/query-builder.php:341
+#: includes/database/utils/query-builder.php:564
+#: includes/database/utils/query-builder.php:663
+#: includes/database/utils/query-builder.php:731
+msgid "Invalid operator: %s"
+msgstr ""
+
+#: includes/database/utils/query-builder.php:411
+#: includes/database/utils/query-builder.php:438
+msgid "Subquery in IN clause must define a FROM clause."
+msgstr ""
+
+#: includes/database/utils/query-builder.php:508
+msgid "BETWEEN operator requires exactly two values."
+msgstr ""
+
+#: includes/database/utils/query-builder.php:558
+msgid "Invalid relation."
+msgstr ""
+
+#: includes/database/utils/query-builder.php:571
+msgid "Subquery  must define a FROM clause."
+msgstr ""
+
+#. translators: %s is direction
+#: includes/database/utils/query-builder.php:700
+msgid "Invalid direction: %s"
+msgstr ""
+
+#: includes/database/utils/query-builder.php:767
+msgid "Subquery in EXISTS must define a FROM clause."
+msgstr ""
+
+#: includes/database/utils/query-builder.php:857
+msgid "SELECT clause must be defined explicitly."
+msgstr ""
+
+#: includes/database/utils/query-builder.php:904
+msgid "Subquery in UNION must define a FROM clause."
+msgstr ""
+
+#: includes/database/utils/query-builder.php:962
+#: includes/database/utils/query-builder.php:988
+msgid "Missing FROM clause"
+msgstr ""
+
+#. translators: %s The database error message.
+#: includes/database/utils/query-builder.php:1037
+msgid "Database error: %s"
+msgstr ""
+
+#: includes/features/create-contact-from-signup.php:52
+msgid "Settings related to create contact on signup."
+msgstr ""
+
+#: includes/features/create-contact-from-signup.php:56
+msgid "Enable create contact on signup."
+msgstr ""
+
+#: includes/features/create-contact-from-signup.php:61
+msgid "The contact status."
+msgstr ""
+
+#: includes/features/create-contact-from-signup.php:68
+msgid "Tags to be added"
+msgstr ""
+
+#: includes/features/create-contact-from-signup.php:70
+msgid "Tags to be added when the contact is created."
+msgstr ""
+
+#: includes/features/create-contact-from-signup.php:77
+msgid "lists to be added"
+msgstr ""
+
+#: includes/features/create-contact-from-signup.php:79
+msgid "lists to be added when the contact is created."
+msgstr ""
+
+#: includes/features/create-contact-from-signup.php:86
+msgid "companies to be added"
+msgstr ""
+
+#: includes/features/create-contact-from-signup.php:88
+msgid "companies to be added when the contact is created."
+msgstr ""
+
+#: includes/functions.php:43
+msgid "Action Scheduler not found!"
+msgstr ""
+
+#: includes/functions.php:43
+msgid "The Action Scheduler is not available on your site. Please install and activate it."
+msgstr ""
+
+#: includes/functions.php:215
+msgid "Subscribe to Newsletter"
+msgstr ""
+
+#. translators: %s template
+#: includes/helper.php:203
+msgid "%s does not exist."
+msgstr ""
+
+#: includes/helper.php:221
+msgid "action_args should not be overwritten when calling academy/get_template."
+msgstr ""
+
+#: includes/register-post-type.php:56
+#: assets/build/backend.0.0.1.js:4
+msgid "Email subject"
+msgstr ""
+
+#: includes/register-post-type.php:67
+msgid "Email pre-header"
+msgstr ""
+
+#: includes/register-post-type.php:78
+msgid "Email Campaign Templates"
+msgstr ""
+
+#: includes/register-post-type.php:139
+msgid "Creation of this post type is disabled via the REST API"
+msgstr ""
+
+#: includes/register-post-type.php:157
+msgid "Email template creation error."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "See more"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "See less"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+#: assets/build/backend.0.0.1.js:4
+msgid "Cancel"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+#: assets/build/backend.0.0.1.js:4
+msgid "Update"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Full screen"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Small screen"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+#: assets/build/backend.0.0.1.js:4
+msgid "Subscribed"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+#: assets/build/backend.0.0.1.js:4
+msgid "Pending"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+#: assets/build/backend.0.0.1.js:4
+msgid "Unsubscribed"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+#: assets/build/backend.0.0.1.js:4
+msgid "Transactional"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+#: assets/build/backend.0.0.1.js:4
+msgid "Bounced"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+#: assets/build/backend.0.0.1.js:4
+msgid "Complained"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Spammed"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Update Subscribers"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Yes"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "No"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Subscriber Status"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Importing Contacts from CSV. Please Do not close this modal"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Total Inserted:"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Total skipped:"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Upload"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid " Import"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+#: assets/build/backend.0.0.1.js:4
+msgid "Import"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "loading..."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Change File"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Browse File"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Remove"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Import Contact"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Add"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Email Sending Starts"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "By Date"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Cumulative"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Create a List"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Create or Import Contacts"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Create a Campaign"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Create a Tag"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Onboarding Checklist"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+#: assets/build/backend.0.0.1.js:4
+msgid "Campaign created successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+#: assets/build/backend.0.0.1.js:4
+msgid "Test Mail Send Successfully"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Campaign updated successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+#: assets/build/backend.0.0.1.js:4
+msgid "Campaign deleted successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Contact created successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Email Send successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Contact updated successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Contact deleted successfully.."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Failed to fetch data"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+#: assets/build/backend.0.0.1.js:4
+msgid "PRO"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Columns"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Reset"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "Apply"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "No visible columns available!!"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+#: assets/build/backend.0.0.1.js:4
+msgid "No Data Available!!!"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "10"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "15"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "20"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "25"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:1
+msgid "30"
+msgstr ""
+
+#. translators: %s: totalItems
+#: assets/build/backend.0.0.1.js:4
+msgid "Showing result %s out of %s"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Rows per page"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Please, create data to see the available list here."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Published"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Draft"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Trash"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Approved"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Approve"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Processing"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Private"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Scheduled"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Sent"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Paused"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Archived"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Confirm"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Items selected"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid " Export"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Tag created successfully"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Tag updated successfully"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Tag deleted successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "List created successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "List updated successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "List deleted successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Email"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "First Name"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Last Name"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Status"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Actions"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Edit"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Delete"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Filter By List"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Filter By Tag"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Filter By Status"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Search Contact"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Delete Permanently"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Are you sure to delete?"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Company created successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Company updated successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Company deleted successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Upload Image"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enter your Last Name"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enter your Email"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Phone"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enter your first name"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Website"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enter website URL"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Identifiers"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "List"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Contact Photo"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Add Address Info"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Country"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "State"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "ZIP"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Address 1"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Address 2"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Drawer Title"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Save"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Close"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "%s"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Saving..."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Update Contact"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Add New Contact"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "First name is required"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Invalid email address"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Email is required"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Status IS required"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Contact Update Successfully"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Contact Create Successfully"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Title"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enter title"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Slug"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enter slug"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Internal Subtitle"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enter internal subtile"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Update Existing List"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Create New List"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Update List"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Create List"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Title is required"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Slug is required"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Use Global Double Opt-in Settings"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Global Double Opt-in Settings: When selected, this list will adhere to the global double opt-in configuration."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Use List Specific Double Opt-in Settings"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "List-Specific Double Opt-in Settings: When selected, subscribers added to this list will follow the list-specific double opt-in configuration. If no list-specific settings are configured, the global double opt-in settings will apply."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Email Subject"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Email Pre Header "
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Add Body"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "After Confirmation Actions"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "After Confirmation Type"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Double Opt-in Email Settings"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Save Settings"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Are you sure, you want to delete these items?"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "ID"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Created"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Action"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Search List"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "No matching results found."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Please, create List to see data here."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Prospect"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Partner"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Reseller"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Vendor"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Other"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Accounting"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Airlines/Aviation"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Alternative Dispute Resolution"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Alternative Medicine"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Animation"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Apparel & Fashion"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Architecture & Planning"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Arts and Crafts"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Automotive"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Aviation & Aerospace"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Banking"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Biotechnology"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Broadcast Media"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Building Materials"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Business Supplies and Equipment"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Capital Markets"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Chemicals"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Civic & Social Organization"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Civil Engineering"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Commercial Real Estate"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Computer & Network Security"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Computer Games"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Computer Hardware"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Computer Networking"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Computer Software"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Internet"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Construction"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Consumer Electronics"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Consumer Goods"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Consumer Services"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Cosmetics"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Dairy"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Defense & Space"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Design"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Education Management"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "E-Learning"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Electrical/Electronic Manufacturing"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Entertainment"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Environmental Services"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Events Services"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Executive Office"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Facilities Services"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Farming"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Financial Services"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Fine Art"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Fishery"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Food & Beverages"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Food Production"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Fund-Raising"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Furniture"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Gambling & Casinos"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Glass, Ceramics & Concrete"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Government Administration"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Government Relations"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Graphic Design"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Health, Wellness and Fitness"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Higher Education"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Hospital & Health Care"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Hospitality"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Human Resources"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Import and Export"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Information Technology and Services"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Insurance"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Investment Banking"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Investment Management"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Legal Services"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Marketing and Advertising"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Real Estate"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Retail"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Software"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Telecommunications"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Transportation/Trucking/Railroad"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Utilities"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Venture Capital & Private Equity"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Veterinary"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Wholesale"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Wireless"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Writing and Editing"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enter internal subtitle"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Update Existing Tag"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Create New Tag"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Create"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Search Tag"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "No matching results found. Please try a different search."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Please, create Tag to see the available list here."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Add Tags"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Label created successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Label updated successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Label deleted successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Label Title"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Select Status"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Update Label"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Add New Label"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Please, create label to see the available list here."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Create New Label"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Manage Labels"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "All"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Label"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Created At"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Broadcast"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "View Details"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Duplicate"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Filter by Labels"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Search Campaign"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "No campaigns found. Try a different search or filter."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enter Title"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "All campaigns"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Create New Campaign"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Create from Scratch"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Inactive Customer Automation"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Tag Applied"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Tag Removed"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Contact's Birthday"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Popular pre-built funnel templates"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Create an Automation Funnel"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Create Contact"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Publish"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Automation Funnel"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Automation Funnels — Available 26 February 2026"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "This feature is still in development and will be released on 26 February. Once available, you’ll be able to build automated workflows with triggers, actions, and conditions to run emails, update contacts, and automate tasks inside GemCRM — all with just a few clicks."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Go to Dashboard"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Visit GemCRM Website"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Business Settings"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Business Name"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enter your business name"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Business Full Address"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enter your business address"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Admin Email Addresses (Internal Use only)"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "{{wp.admin_email}}"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Settings updated successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "General"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Auto Sync User & Contact Data"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Automatically keep WordPress user data and GemCRM contact data in sync."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Delete Contact When WP User Is Deleted"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Automatically remove the GemCRM contact when a WordPress user account is deleted"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enable Role-Based Tag Mapping"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Apply specific tags to contacts when their WordPress role changes."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Role"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Tags Added"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Tags Removed"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Comment Form Subscription"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Automatically subscribe commenters to GemCRM lists and tags."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Subscription Checkbox Label"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Automatically check the subscription box when the comment form loads."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Checkbox Label for Comment Form"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Assign List"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Assign Tags"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enable Email Confirmation"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Send a confirmation email before adding the commenter as a subscriber."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Hide subscription checkbox for existing subscribers"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Do not show the checkbox if the commenter is already subscribed."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Email Settings"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Sender From settings"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Ensure your \"From Name\" and \"Email Address\" align with your verified domain/SMTP configuration. Inconsistent settings may trigger spam filters or result in delivery failure."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "From Name"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Email From Name"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "From Email Address"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Reply to Name"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enter Reply Name"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Reply to Email (Optional)"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enter Reply Email Address"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Maximum Retry Attempts"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enter Maximum Retry Attempts"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Global Footer Settings"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Set your default email footer and contact info. These details will appear at the bottom of all outgoing messages."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Email Footer"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Double Opt-in Settings"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Email Pre Header"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enter Redrict Links"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Setting"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Save Setting"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Template created successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Template updated successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Template deleted successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Something went wrong"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Are you sure to delete these templates?"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Search Template"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Export & Import"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Please, create Email Template first."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Create New Template"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Email sequence created successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Email sequence updated successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Email sequence deleted successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Campaign saved successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Create new email sequence"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Create Sequence"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Sequence Title"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Newsletter Subscribers "
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Subscribers"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Emails"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Search Sequence"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Please, create Email Sequence first."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Are you sure, you want to delete these sequences?"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Unlock advanced features and take your CRM experience to the next level with GemCRM Pro."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Email Sequence"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Email Sequence is a pro feature"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Run automated email sequences that keep your audience engaged consistently, without manual work."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Get GemCRM Pro"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Recurring campaign created successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Recurring campaign updated successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Recurring campaign deleted successfully."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Attach"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid " Label Title"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "  No Data Available!!!"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Bulk Assign Label"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Recurring Email Campaigns"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Create New Recurring Campaign"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Recurring Campaigns is a pro feature"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Run automated recurring campaigns that keep your audience engaged consistently, without manual work."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Edit Primary Automation Trigger"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Contact added in any of the selected lists"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "contact added in all of the selected lists"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Automation Name"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Internal Description"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Select Lists"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Run When"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Run the automation actions even contact status is not in subscribed status"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Conditions"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Restart the Automation Multiple times for a contact for this event."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "List Applied"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Back to Templates"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Internal Label"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Select the trigger for this automation"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "New Condition"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Set Condition"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "New Goal"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Set Lists"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid " Automation Funnel"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "HELLO"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Campaign title is required"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Title must be at least 3 characters"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Email subject is required"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Subject must be at least 3 characters"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Import Template"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Loading..."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "No template found"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Send test email"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Type custom email to send test or leave blank to send current user email"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Send Email"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Please note, some smart codes like footer links may not work on test email"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Campaign Compose"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Compose"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Subject and Settings"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enable A/B testing for email subjects"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Your provided priority will be converted to percent and it’s relative"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Subject"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Priority (%)"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Priority"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Add Subject"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Email Pre-Header"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Set Custom From Name and Email"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "From Email"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Reply To Name"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Reply To Email"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Add UTM Parameters For URLs"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Campaign Source (required)"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Source"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Campaign Medium (required)"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Medium"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Campaign Name"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Name"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Campaign Term"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Term"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Campaign Content"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Content"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Send a test email"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Select A List"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Select Tag"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Included Contacts"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Contacts you want to include"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Excluded Contacts"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Contacts you want to exclude"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Schedule This Email Campaign Now"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "If you think everything is alright. You can broadcast/Schedule the emails now."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "When you send the emails?"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Select Date & Time"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Close notification"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Provide the basic information of your recurring email campaign"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Title of the Recurring Campaign"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "How often you want to send this email?"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Select which day you want to send email"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Which time you would like to schedule"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Send Emails automatically to the selected day and time"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "20% Off"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Marketing medium"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Campaign name (required)"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Product, promo code or slogan"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Identify the paid keywords"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Use to differentiate ads"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Email Body"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Send Test Mail"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Conditions for sending emails weekly email"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Send emails if"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Select Condition"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Published within days"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Days"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Add Condition"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Select Lists and Tags that you want to send emails for this campaign."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Select Lists and Tags that you want to exclude from this campaign."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Recurring Campaign Title is required"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "No list assigned yet"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "No tags assigned yet"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Basic Info"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Address Info"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Save Changes"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Date"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "View"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Resend"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "No emails found for this contact."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Company Name"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enter Company Name"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enter Company Email"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Enter Company Phone"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Company Logo"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Website URL"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Owner"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Owner Name"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Type"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Select Type"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Industry"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Select Industry"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Description"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Add Custom Data"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Emails Stats"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Link Activity"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "URL"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Unique Clicks"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "No link activity found"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Scheduled on"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Total Recipients"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Sent By"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "No content"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Email Sent"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Search Email"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "No emails found."
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Campaign Details"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Campaign Report"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Campaign Overview"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Recurring Campaign Report"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Recurring Campaign Overview"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "License"
+msgstr ""
+
+#: assets/build/backend.0.0.1.js:4
+msgid "Get Pro"
+msgstr ""

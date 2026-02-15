@@ -1,0 +1,2598 @@
+/*!************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/components/Modal/styles.scss ***!
+  \************************************************************************************************************************************************************************************************************************************************************************************************/
+body.ReactModal__Body--open {
+  overflow: hidden;
+}
+
+.gemcrm-react-modal {
+  position: relative;
+  background: var(--gemcrm-background);
+  border-radius: 6px;
+  transition: all ease 0.8s;
+}
+.gemcrm-react-modal * {
+  font-family: var(--gemcrm-font);
+}
+.gemcrm-react-modal--small {
+  width: 600px;
+}
+.gemcrm-react-modal--medium {
+  width: 1020px;
+}
+.gemcrm-react-modal--large {
+  width: calc(100vw - 17px);
+  min-height: 100vh;
+}
+.gemcrm-react-modal__head {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  flex-direction: row;
+  align-items: center;
+  margin: 0 24px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--gemcrm-border-color);
+}
+.gemcrm-react-modal__head-title {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--gemcrm-font-color);
+  margin: 0;
+}
+.gemcrm-react-modal__head p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-right: auto;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+.gemcrm-react-modal__head p .gemcrm-icon--angle-right {
+  position: relative;
+  right: 0;
+  rotate: none;
+}
+.gemcrm-react-modal__head p .gemcrm-icon--angle-right::before {
+  font-size: 12px;
+  color: #0F0E16;
+}
+.gemcrm-react-modal__content {
+  background: var(--gemcrm-background);
+  padding: 24px;
+}
+.gemcrm-react-modal__content .gemcrm-btn-close-modal {
+  position: absolute;
+  right: -12px;
+  top: -12px;
+  background: #fff;
+  border: none;
+  padding: 8px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.gemcrm-react-modal__content .gemcrm-btn-close-modal:hover .gemcrm-icon--close::before {
+  color: var(--gemcrm-primary-color-color);
+}
+.gemcrm-react-modal__content .gemcrm-editor {
+  padding: unset;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-bottom: 10px;
+}
+.gemcrm-react-modal__content .gemcrm-editor__title {
+  margin-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.gemcrm-react-modal__content .gemcrm-editor__title-input {
+  font-weight: 400;
+  font-size: 14px;
+  height: 40px;
+  background: #FFFFFF;
+  border: 1px solid var(--gemcrm-border-color) !important;
+  border-radius: 4px;
+  margin: 0;
+}
+.gemcrm-react-modal__content .gemcrm-editor-title {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  letter-spacing: 0.02em;
+  color: #1C1F22;
+}
+.gemcrm-react-modal__content .gemcrm-editor .mce-tinymce .mce-toolbar-grp {
+  border-bottom: unset !important;
+  background: transparent !important;
+}
+.gemcrm-react-modal__content .gemcrm-table__table {
+  overflow-x: scroll;
+}
+.gemcrm-react-modal__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin: 0 24px;
+  padding: 20px 0;
+  border-top: 1px solid var(--gemcrm-border-color);
+  background: var(--gemcrm-background);
+}
+.gemcrm-react-modal__footer .gemcrm-btn--cancel {
+  background: transparent;
+}
+
+.gemcrm-react-modal__content {
+  -ms-overflow-style: none; /* for Internet Explorer, Edge */
+  scrollbar-width: none; /* for Firefox */
+  overflow-y: scroll;
+}
+.gemcrm-react-modal__content::-webkit-scrollbar {
+  display: none; /* for Chrome, Safari, and Opera */
+}
+/*!****************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/components/Loader/preloader.scss ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************************************/
+.gemcrm-preloader {
+  overflow: visible;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.gemcrm-preloader svg {
+  width: 45px;
+  height: 45px;
+  overflow: visible !important;
+  margin: 15px !important;
+}
+.gemcrm-preloader svg circle {
+  stroke-width: 4px;
+}
+.gemcrm-preloader svg path {
+  stroke-width: 4px;
+  color: var(--gemcrm-primary-color);
+}
+/*!********************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/components/CustomVerticalProgressbar/styles.scss ***!
+  \********************************************************************************************************************************************************************************************************************************************************************************************************************/
+.animation-bar-1 {
+  position: relative;
+  display: block;
+  padding: 5px;
+  font-size: 16px;
+  line-height: 16px;
+  border-radius: 30px;
+  background: rgba(0, 0, 0, 0.1);
+  box-shadow: inset 1px 5px 2px rgba(0, 0, 0, 0.196), 0 1px rgba(255, 255, 255, 0.8);
+}
+
+.animation-bar-1 span {
+  position: relative;
+  display: inline-block;
+  vertical-align: middle;
+  width: var(--progress);
+  height: 20px;
+  border-radius: 10px 0 0 10px;
+  overflow: hidden;
+  background-color: var(--gemcrm-primary-color);
+  background-size: 100%;
+  background-image: linear-gradient(to bottom, color-mix(in srgb, var(--gemcrm-primary-color) 90%, black), color-mix(in srgb, var(--gemcrm-primary-color) 60%, black));
+}
+
+.animation-bar-1 span.is-complete {
+  border-radius: 10px;
+}
+
+.animation-bar-1 span::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background-image: linear-gradient(45deg, #fff 25%, transparent 25%, transparent 50%, #fff 50%, #fff 75%, transparent 75%, transparent);
+  background-size: 30px 30px;
+  opacity: 0.3;
+  animation: progress-bar-1-after 0.5s linear infinite;
+}
+
+@keyframes progress-bar-1-after {
+  0% {
+    background-position: 0 100%;
+  }
+  100% {
+    background-position: 30px 100%;
+  }
+}
+/*!**********************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/containers/pages/Dashboard/styles.scss ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************************************/
+.gemcrm-link {
+  outline: none !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+.gemcrm-link:focus, .gemcrm-link:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+/*!*************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/components/TopBar/styles.scss ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************************/
+.gemcrm-heading-topbar--campaign-compose {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--gemcrm-border-color);
+}
+.gemcrm-heading-topbar--settings {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--gemcrm-border-color);
+}
+.gemcrm-heading-topbar--recurring-email-campaigns {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--gemcrm-border-color);
+}
+.gemcrm-heading-topbar--email-body {
+  padding-bottom: 16px;
+  margin-top: 24px;
+  border-bottom: 1px solid var(--gemcrm-border-color);
+}
+/*!*****************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/components/Pagination/styles.scss ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************************************************/
+.gemcrm-pagination {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin: 15px;
+}
+.gemcrm-pagination .gemcrm-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.08);
+  padding: 0;
+}
+.gemcrm-pagination .gemcrm-btn:hover {
+  background: var(--gemcrm-primary-color);
+}
+.gemcrm-pagination .gemcrm-btn:hover .gemcrm-icon {
+  color: #FFF;
+}
+.gemcrm-pagination .gemcrm-btn .gemcrm-icon {
+  color: #999999;
+  font-size: 14px;
+}
+.gemcrm-pagination .gemcrm-pagination-list {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px;
+  margin: 0;
+}
+.gemcrm-pagination .gemcrm-pagination-list__item {
+  width: 30px;
+  height: 30px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  margin: 0;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 36px;
+  border: 1px solid var(--gemcrm-border-color);
+}
+.gemcrm-pagination .gemcrm-pagination-list__item:hover {
+  background: #F5F5F5;
+  color: #0F0E16;
+}
+.gemcrm-pagination .gemcrm-pagination-list__item-dots {
+  letter-spacing: 4px;
+  font-weight: 500;
+  padding-left: 4px;
+  color: #999;
+  pointer-events: none;
+}
+.gemcrm-pagination .gemcrm-pagination-list__item-dots:hover {
+  background: none;
+  color: none;
+  border-radius: unset;
+}
+.gemcrm-pagination .gemcrm-pagination-list__item-active {
+  background: var(--gemcrm-primary-color);
+  color: #fff;
+  cursor: default;
+}
+.gemcrm-pagination .gemcrm-pagination-list__item-active:hover {
+  background: var(--gemcrm-primary-color);
+  color: #fff;
+}
+/*!*****************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/components/OptionMenu/styles.scss ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************************************************/
+.gemcrm-dropdown-menu {
+  position: relative;
+  border-radius: 4px;
+  border: 1px solid var(--gemcrm-border-color) !important;
+  cursor: pointer;
+  background: transparent;
+  padding: 0px 4px !important;
+}
+.gemcrm-dropdown-menu:focus, .gemcrm-dropdown-menu:hover {
+  background: var(--gemcrm-secondary-color);
+  color: none;
+}
+.gemcrm-dropdown-menu__lists .gemcrm-more-options {
+  position: relative;
+  min-width: 175px;
+  z-index: 99999;
+  border-radius: 4px;
+  border: 1px solid var(--gemcrm-border-color);
+  background: var(--gemcrm-background);
+  margin: 0;
+  padding: 8px 8px 4px 8px;
+  box-shadow: 0px 12px 24px -4px rgba(16, 24, 40, 0.08);
+}
+.gemcrm-dropdown-menu__lists .gemcrm-more-options__item {
+  cursor: pointer;
+  margin-bottom: 0;
+  border-radius: 6px;
+  list-style: none;
+}
+.gemcrm-dropdown-menu__lists .gemcrm-more-options__item a, .gemcrm-dropdown-menu__lists .gemcrm-more-options__item button {
+  cursor: pointer;
+  border: none;
+  width: 100%;
+  color: var(--gemcrm-font-color);
+  border-radius: 6px;
+  padding: 8px 10px 8px 10px;
+  display: flex;
+  margin-bottom: 4px;
+}
+.gemcrm-dropdown-menu__lists .gemcrm-more-options__item a:hover, .gemcrm-dropdown-menu__lists .gemcrm-more-options__item button:hover {
+  background: var(--gemcrm-secondary-color);
+  color: var(--gemcrm-font-color);
+  border-radius: 4px;
+}
+.gemcrm-dropdown-menu__lists .gemcrm-more-options__item a .gemcrm-icon-slash, .gemcrm-dropdown-menu__lists .gemcrm-more-options__item button .gemcrm-icon-slash {
+  width: 18px;
+  margin-right: 10px;
+}
+.gemcrm-dropdown-menu__lists .gemcrm-more-options__item a .gemcrm-icon, .gemcrm-dropdown-menu__lists .gemcrm-more-options__item button .gemcrm-icon {
+  margin-right: 10px;
+  font-size: 20px;
+}
+.gemcrm-dropdown-menu__lists .gemcrm-more-options__item a .gemcrm-icon--reset, .gemcrm-dropdown-menu__lists .gemcrm-more-options__item button .gemcrm-icon--reset {
+  font-size: 14px;
+  font-weight: 500;
+}
+.gemcrm-dropdown-menu__lists .gemcrm-more-options__item a .gemcrm-icon--edit, .gemcrm-dropdown-menu__lists .gemcrm-more-options__item button .gemcrm-icon--edit {
+  font-size: 20px;
+}
+.gemcrm-dropdown-menu__lists .gemcrm-more-options__item a .gemcrm-icon--delete::before, .gemcrm-dropdown-menu__lists .gemcrm-more-options__item button .gemcrm-icon--delete::before {
+  color: #fff;
+}
+.gemcrm-dropdown-menu__lists .gemcrm-more-options__item a .gemcrm-btn--label, .gemcrm-dropdown-menu__lists .gemcrm-more-options__item button .gemcrm-btn--label {
+  pointer-events: none;
+  font-size: 12px;
+}
+.gemcrm-dropdown-menu__lists .gemcrm-more-options__item a .dashicons, .gemcrm-dropdown-menu__lists .gemcrm-more-options__item button .dashicons {
+  font-size: 16px;
+  height: auto;
+  width: auto;
+}
+.gemcrm-dropdown-menu__lists .gemcrm-more-options__item .gemcrm-btn--trash {
+  color: var(--gemcrm-placing);
+}
+.gemcrm-dropdown-menu__lists .gemcrm-more-options__item .gemcrm-btn--trash .gemcrm-icon::before {
+  color: var(--gemcrm-placing);
+}
+.gemcrm-dropdown-menu__lists .gemcrm-more-options__item .gemcrm-btn--trash:hover {
+  color: var(--gemcrm-placing);
+}
+.gemcrm-dropdown-menu__lists .gemcrm-more-options__item .gemcrm-option-separator {
+  margin: 4px 0;
+}
+.gemcrm-dropdown-menu__inline {
+  display: flex;
+}
+.gemcrm-dropdown-menu__inline-form:not(.gemcrm-dropdown-menu__inline-form:last-child) {
+  border-right: 1px solid var(--gemcrm-border-color);
+  padding-right: 2px;
+  margin-right: 2px;
+}
+.gemcrm-dropdown-menu__inline-form .gemcrm-btn--inline {
+  padding: 0;
+  color: var(--gemcrm-warn-muted);
+}
+.gemcrm-dropdown-menu__inline-form .gemcrm-btn--trash {
+  padding: 0;
+  color: var(--gemcrm-placing);
+}
+/*!*************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/components/Search/styles.scss ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************************/
+.gemcrm-search-component {
+  position: relative;
+  display: inline-block;
+}
+.gemcrm-search-component .gemcrm-icon--search {
+  z-index: 12;
+  line-height: 1;
+}
+.gemcrm-search-component input.gemcrm-search-component__input {
+  height: 38px;
+  padding-left: 40px;
+  padding-right: 20px;
+  max-width: 300px;
+  width: 100%;
+  border: 1px solid var(--gemcrm-border-color);
+}
+.gemcrm-search-component input.gemcrm-search-component__input:hover, .gemcrm-search-component input.gemcrm-search-component__input:focus {
+  border-color: var(--gemcrm-primary);
+}
+.gemcrm-search-component__search {
+  position: absolute;
+  top: 13px;
+  left: 15px;
+  bottom: 0;
+  cursor: pointer;
+  font-size: 15px;
+  color: #999;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  margin: 0 !important;
+}
+.gemcrm-search-component__control {
+  width: 40px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  cursor: pointer;
+  font-size: 15px;
+  color: #999;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+.gemcrm-search-component__control:hover, .gemcrm-search-component__control:focus {
+  background: none;
+  color: #f94d4d;
+  border: 0;
+}
+/*!********************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/components/StatusOptions/styles.scss ***!
+  \********************************************************************************************************************************************************************************************************************************************************************************************************/
+.gemcrm-dropdown-option {
+  position: relative;
+  cursor: pointer;
+  padding: 8px 12px !important;
+  border-radius: 999px;
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 125px;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+.gemcrm-dropdown-option span.label {
+  text-transform: capitalize;
+  font-size: 14px;
+  line-height: 18px;
+}
+.gemcrm-dropdown-option .gemcrm-icon--chevron-down,
+.gemcrm-dropdown-option .gemcrm-icon--chevron-down::before {
+  color: currentColor !important;
+}
+.gemcrm-dropdown-option--completed, .gemcrm-dropdown-option--publish, .gemcrm-dropdown-option--approved, .gemcrm-dropdown-option--pass, .gemcrm-dropdown-option--future, .gemcrm-dropdown-option--subscribed, .gemcrm-dropdown-option--sent, .gemcrm-dropdown-option--published, .gemcrm-dropdown-option--active {
+  color: #00AD6B;
+  border: none;
+  background: rgba(36, 161, 72, 0.1);
+}
+.gemcrm-dropdown-option--processing, .gemcrm-dropdown-option--pending, .gemcrm-dropdown-option--submitted, .gemcrm-dropdown-option--paused {
+  color: #FDB022;
+  border: none;
+  background: rgba(236, 152, 20, 0.12);
+}
+.gemcrm-dropdown-option--draft, .gemcrm-dropdown-option--private {
+  color: #0F0E16;
+  border: none;
+  background: rgba(114, 114, 114, 0.12);
+}
+.gemcrm-dropdown-option--archived {
+  color: #6B7280;
+  border: none;
+  background: rgba(107, 114, 128, 0.12);
+}
+.gemcrm-dropdown-option--cancel, .gemcrm-dropdown-option--trash, .gemcrm-dropdown-option--failed, .gemcrm-dropdown-option--unsubscribed {
+  color: #FF4D4D;
+  border: none;
+  background: rgba(244, 72, 63, 0.12);
+}
+.gemcrm-dropdown-option--bounced {
+  color: #6F42C1;
+  border: none;
+  background: #e1d7f6;
+}
+.gemcrm-dropdown-option--complained {
+  color: #8B0000;
+  border: none;
+  background: #f7bbbb;
+}
+.gemcrm-dropdown-option--transactional, .gemcrm-dropdown-option--scheduled {
+  color: #007BFF;
+  border: none;
+  background: #d9e5f1;
+}
+.gemcrm-dropdown-option .gemcrm-icon--angle-down {
+  pointer-events: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.gemcrm-dropdown-option .gemcrm-icon--angle-down::before {
+  font-size: 8px;
+}
+.gemcrm-dropdown-option__lists .gemcrm-more-status-options {
+  position: relative;
+  min-width: 175px;
+  z-index: 99999;
+  border-radius: 4px;
+  background: #fff;
+  margin: 0;
+  padding: 5px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--gemcrm-border-color);
+  box-shadow: rgba(0, 0, 0, 0.04) 0px 1px 1px;
+}
+.gemcrm-dropdown-option__lists .gemcrm-more-status-options__item {
+  display: flex;
+  color: var(--gemcrm-font-color);
+  background: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 15px;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+.gemcrm-dropdown-option__lists .gemcrm-more-status-options__item:last-child {
+  margin-bottom: 0;
+}
+.gemcrm-dropdown-option__lists .gemcrm-more-status-options__item:hover, .gemcrm-dropdown-option__lists .gemcrm-more-status-options__item.active {
+  color: var(--gemcrm-font-color);
+  background: #F5F5F5;
+}
+/*!*****************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/components/BulkAction/styles.scss ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************************************************/
+.gemcrm-snackbar-action {
+  position: absolute;
+  bottom: 30px;
+  left: 35%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0px 12px 72px -8px rgba(16, 24, 40, 0.25);
+  background: rgb(255, 255, 255);
+  padding: 12px;
+}
+.gemcrm-snackbar-action .gemcrm-btn {
+  padding: 8px 16px;
+}
+.gemcrm-snackbar-action .gemcrm-btn--restore {
+  background: rgba(114, 114, 114, 0.12);
+  color: #727272;
+}
+.gemcrm-snackbar-action .gemcrm-btn--restore:hover {
+  background: rgba(114, 114, 114, 0.12);
+}
+.gemcrm-snackbar-action .gemcrm-btn--delete, .gemcrm-snackbar-action .gemcrm-btn--trash-delete {
+  background: rgb(255, 77, 77);
+  color: #FFF;
+}
+.gemcrm-snackbar-action .gemcrm-btn--delete:hover, .gemcrm-snackbar-action .gemcrm-btn--trash-delete:hover {
+  background: rgb(255, 77, 77);
+}
+.gemcrm-snackbar-action .gemcrm-btn--close {
+  padding: 8px;
+}
+.gemcrm-snackbar-action .gemcrm-btn--draft {
+  padding: 8px;
+  border: 1px solid var(--gemcrm-border-color);
+  background: transparent;
+  color: var(--gemcrm-font-color);
+}
+.gemcrm-snackbar-action .gemcrm-btn--publish {
+  padding: 8px;
+  color: #FFF;
+  background: #00AD6B;
+}
+.gemcrm-snackbar-action .gemcrm-btn--publish:hover, .gemcrm-snackbar-action .gemcrm-btn--publish:focus {
+  background: #00AD6B;
+}
+.gemcrm-snackbar-action__before, .gemcrm-snackbar-action__after {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 20px;
+}
+.gemcrm-snackbar-action__before .gemcrm-snackbar-action__right .gemcrm-btn--trash {
+  background: #FF4D4D;
+}
+.gemcrm-snackbar-action__left, .gemcrm-snackbar-action__right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.gemcrm-snackbar-action__left .gemcrm-snackbar-action__items-length {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+}
+.gemcrm-snackbar-action__left .gemcrm-snackbar-action__items-length span {
+  width: 58px;
+  height: 20px;
+  padding: 4px 8px;
+  border: 1px solid var(--gemcrm-border-color);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.gemcrm-snackbar-action__left .gemcrm-snackbar-action__items-length p {
+  margin: 0;
+}
+.gemcrm-snackbar-action__left .gemcrm-btn--confirm {
+  color: var(--gemcrm-background);
+  background: var(--gemcrm-primary-color);
+}
+
+@media (max-width: 1024px) {
+  .gemcrm-snackbar-action {
+    left: 25%;
+  }
+}
+@media (max-width: 768px) {
+  .gemcrm-snackbar-action {
+    left: 20%;
+  }
+}
+@media (min-width: 1280px) {
+  .gemcrm-snackbar-action {
+    left: 40%;
+  }
+}
+/*!**************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/components/Tooltip/styles.scss ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************************************/
+.gemcrm-tooltip {
+  display: inline-block;
+  position: relative;
+}
+.gemcrm-tooltip__box {
+  position: absolute;
+  background: var(--gemcrm-primary-color);
+  color: #fff;
+  padding: 4px 6px;
+  border-radius: 4px;
+  font-size: 14px;
+  z-index: 100;
+  transition: opacity 0.2s;
+  z-index: 9999;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+.gemcrm-tooltip__box--top {
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 8px;
+}
+.gemcrm-tooltip__box--right {
+  top: 50%;
+  left: 100%;
+  transform: translateY(-50%);
+  margin-left: 8px;
+}
+.gemcrm-tooltip__box--bottom {
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-top: 8px;
+}
+.gemcrm-tooltip__box--left {
+  top: 50%;
+  right: 100%;
+  transform: translateY(-50%);
+  margin-right: 8px;
+}
+.gemcrm-tooltip__box--top-left {
+  bottom: 100%;
+  left: 0;
+  margin-bottom: 8px;
+}
+.gemcrm-tooltip__box--top-right {
+  bottom: 100%;
+  right: -8px;
+  margin-bottom: 8px;
+}
+.gemcrm-tooltip__arrow {
+  width: 0;
+  height: 0;
+  position: absolute;
+  border-style: solid;
+}
+.gemcrm-tooltip__arrow--top {
+  top: 100%;
+  left: 50%;
+  border-width: 5px 5px 0 5px;
+  border-color: var(--gemcrm-primary-color) transparent transparent transparent;
+  transform: translateX(-50%);
+}
+.gemcrm-tooltip__arrow--right {
+  top: 50%;
+  left: -5px;
+  border-width: 5px 5px 5px 0;
+  border-color: transparent var(--gemcrm-primary-color) transparent transparent;
+  transform: translateY(-50%);
+}
+.gemcrm-tooltip__arrow--bottom {
+  bottom: 100%;
+  left: 50%;
+  border-width: 0 5px 5px 5px;
+  border-color: transparent transparent var(--gemcrm-primary-color) transparent;
+  transform: translateX(-50%);
+}
+.gemcrm-tooltip__arrow--left {
+  top: 50%;
+  right: -5px;
+  border-width: 5px 0 5px 5px;
+  border-color: transparent transparent transparent var(--gemcrm-primary-color);
+  transform: translateY(-50%);
+}
+.gemcrm-tooltip__arrow--top-left {
+  top: 100%;
+  left: 10px;
+  border-width: 5px 5px 0 5px;
+  border-color: var(--gemcrm-primary-color) transparent transparent transparent;
+}
+.gemcrm-tooltip__arrow--top-right {
+  top: 100%;
+  right: 10px;
+  border-width: 5px 5px 0 5px;
+  border-color: var(--gemcrm-primary-color) transparent transparent transparent;
+}
+/*!***************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/components/Formik/Checkbox/switchfield.scss ***!
+  \***************************************************************************************************************************************************************************************************************************************************************************************************************/
+.switch-field-wrapper {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.gemcrm-control-switch {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 24px;
+}
+.gemcrm-control-switch input[type=checkbox] {
+  width: 0;
+  height: 0;
+  opacity: 0;
+}
+.gemcrm-control-switch .gemcrm-slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--gemcrm-border-color);
+  transition: 0.4s;
+  border-radius: 12.5px;
+}
+.gemcrm-control-switch .gemcrm-slider:before {
+  content: "";
+  position: absolute;
+  height: 18px;
+  width: 18px;
+  background: rgba(255, 255, 255, 0.9098039216);
+  left: 3px;
+  bottom: 3px;
+  border-radius: 50%;
+  transition: 0.2s;
+}
+
+.gemcrm-control-switch input:checked + .gemcrm-slider {
+  background-color: var(--gemcrm-primary-color);
+}
+
+.gemcrm-control-switch input:checked + .gemcrm-slider:before {
+  transform: translateX(16px);
+}
+/*!**********************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/components/Formik/Checkbox/styles.scss ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************************************/
+.form-group--radio-check {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+.form-group--radio-check .form-group {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.form-group--radio-check .form-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.gemcrm-pro-badge {
+  background: #FFA943;
+  color: #fff;
+  border-radius: 2px;
+  padding: 3px 6px;
+  font-size: 10px;
+  margin-left: 3px;
+  line-height: 1;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 2px;
+  transform: translateY(-10px);
+}
+/*!******************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/components/UploadImage/styles.scss ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************************************/
+.gemcrm-upload-image {
+  position: relative;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+.gemcrm-upload-image .gemcrm-upload-preview {
+  position: relative;
+  width: 200px;
+  height: 150px;
+  cursor: pointer;
+}
+.gemcrm-upload-image .gemcrm-upload-preview .gemcrm-upload-preview-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 6px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: 0.3s;
+  border: 1px solid var(--gemcrm-border-color);
+}
+.gemcrm-upload-image .gemcrm-upload-preview .gemcrm-upload-remove-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: rgba(255, 255, 255, 0.8509803922);
+  border: none;
+  padding: 6px;
+  border-radius: 50%;
+  cursor: pointer;
+  opacity: 0;
+  transition: 0.25s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.gemcrm-upload-image .gemcrm-upload-preview:hover .gemcrm-upload-remove-btn {
+  opacity: 1;
+}
+
+.gemcrm-upload-before {
+  height: 150px;
+  width: 200px;
+}
+.gemcrm-upload-before button {
+  height: 100%;
+  width: 100%;
+}
+/*!**************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/components/Chakra/GEMCRMDrawer/styles.scss ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************************************************/
+body.gemcrm-drawer-open--end-xs {
+  margin-right: 300px;
+  transition: margin 0.3s ease;
+}
+body.gemcrm-drawer-open--end-sm {
+  margin-right: 406px;
+  transition: margin 0.3s ease;
+}
+body.gemcrm-drawer-open--end-md {
+  margin-right: 495px;
+  transition: margin 0.3s ease;
+}
+
+body.gemcrm-drawer-open--start-xs {
+  margin-left: 300px;
+  transition: margin 0.3s ease;
+}
+body.gemcrm-drawer-open--start-sm {
+  margin-right: 406px;
+  transition: margin 0.3s ease;
+}
+body.gemcrm-drawer-open--start-md {
+  margin-right: 495px;
+  transition: margin 0.3s ease;
+}
+
+.gemcrm-drawer {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  z-index: 999;
+}
+.gemcrm-drawer--open {
+  opacity: 1;
+  visibility: visible;
+  width: auto;
+}
+.gemcrm-drawer--end .gemcrm-drawer__panel {
+  right: 0;
+  transform: translateX(100%);
+}
+.gemcrm-drawer--open.gemcrm-drawer--end .gemcrm-drawer__panel {
+  transform: translateX(0);
+}
+.gemcrm-drawer--xs .gemcrm-drawer__panel {
+  width: 320px;
+}
+.gemcrm-drawer--sm .gemcrm-drawer__panel {
+  width: 448px;
+}
+.gemcrm-drawer--md .gemcrm-drawer__panel {
+  width: 512px;
+}
+.gemcrm-drawer--lg .gemcrm-drawer__panel {
+  width: 672px;
+}
+.gemcrm-drawer--xl .gemcrm-drawer__panel {
+  width: 896px;
+}
+.gemcrm-drawer--full .gemcrm-drawer__panel {
+  width: 100vw;
+}
+.gemcrm-drawer__overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  transition: opacity 0.3s ease;
+}
+.gemcrm-drawer__panel {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  background: #fff;
+  width: 400px !important;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+.gemcrm-drawer__trigger {
+  padding: 10px 18px;
+  background: #0073aa;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+/*!**************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/components/Chakra/GEMCRMDrawer/suffix.scss ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************************************************/
+.gemcrm-drawer--contact-form .gemcrm-drawer-body {
+  padding: 24px 24px 0 24px;
+}
+/*!****************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./node_modules/quill/dist/quill.snow.css ***!
+  \****************************************************************************************************************************************************************************************************************************/
+/*!
+ * Quill Editor v2.0.3
+ * https://quilljs.com
+ * Copyright (c) 2017-2024, Slab
+ * Copyright (c) 2014, Jason Chen
+ * Copyright (c) 2013, salesforce.com
+ */
+.ql-container{box-sizing:border-box;font-family:Helvetica,Arial,sans-serif;font-size:13px;height:100%;margin:0;position:relative}.ql-container.ql-disabled .ql-tooltip{visibility:hidden}.ql-container:not(.ql-disabled) li[data-list=checked] > .ql-ui,.ql-container:not(.ql-disabled) li[data-list=unchecked] > .ql-ui{cursor:pointer}.ql-clipboard{left:-100000px;height:1px;overflow-y:hidden;position:absolute;top:50%}.ql-clipboard p{margin:0;padding:0}.ql-editor{box-sizing:border-box;counter-reset:list-0 list-1 list-2 list-3 list-4 list-5 list-6 list-7 list-8 list-9;line-height:1.42;height:100%;outline:none;overflow-y:auto;padding:12px 15px;-o-tab-size:4;tab-size:4;-moz-tab-size:4;text-align:left;white-space:pre-wrap;word-wrap:break-word}.ql-editor > *{cursor:text}.ql-editor p,.ql-editor ol,.ql-editor pre,.ql-editor blockquote,.ql-editor h1,.ql-editor h2,.ql-editor h3,.ql-editor h4,.ql-editor h5,.ql-editor h6{margin:0;padding:0}@supports (counter-set:none){.ql-editor p,.ql-editor h1,.ql-editor h2,.ql-editor h3,.ql-editor h4,.ql-editor h5,.ql-editor h6{counter-set:list-0 list-1 list-2 list-3 list-4 list-5 list-6 list-7 list-8 list-9}}@supports not (counter-set:none){.ql-editor p,.ql-editor h1,.ql-editor h2,.ql-editor h3,.ql-editor h4,.ql-editor h5,.ql-editor h6{counter-reset:list-0 list-1 list-2 list-3 list-4 list-5 list-6 list-7 list-8 list-9}}.ql-editor table{border-collapse:collapse}.ql-editor td{border:1px solid #000;padding:2px 5px}.ql-editor ol{padding-left:1.5em}.ql-editor li{list-style-type:none;padding-left:1.5em;position:relative}.ql-editor li > .ql-ui:before{display:inline-block;margin-left:-1.5em;margin-right:.3em;text-align:right;white-space:nowrap;width:1.2em}.ql-editor li[data-list=checked] > .ql-ui,.ql-editor li[data-list=unchecked] > .ql-ui{color:#777}.ql-editor li[data-list=bullet] > .ql-ui:before{content:'\2022'}.ql-editor li[data-list=checked] > .ql-ui:before{content:'\2611'}.ql-editor li[data-list=unchecked] > .ql-ui:before{content:'\2610'}@supports (counter-set:none){.ql-editor li[data-list]{counter-set:list-1 list-2 list-3 list-4 list-5 list-6 list-7 list-8 list-9}}@supports not (counter-set:none){.ql-editor li[data-list]{counter-reset:list-1 list-2 list-3 list-4 list-5 list-6 list-7 list-8 list-9}}.ql-editor li[data-list=ordered]{counter-increment:list-0}.ql-editor li[data-list=ordered] > .ql-ui:before{content:counter(list-0, decimal) '. '}.ql-editor li[data-list=ordered].ql-indent-1{counter-increment:list-1}.ql-editor li[data-list=ordered].ql-indent-1 > .ql-ui:before{content:counter(list-1, lower-alpha) '. '}@supports (counter-set:none){.ql-editor li[data-list].ql-indent-1{counter-set:list-2 list-3 list-4 list-5 list-6 list-7 list-8 list-9}}@supports not (counter-set:none){.ql-editor li[data-list].ql-indent-1{counter-reset:list-2 list-3 list-4 list-5 list-6 list-7 list-8 list-9}}.ql-editor li[data-list=ordered].ql-indent-2{counter-increment:list-2}.ql-editor li[data-list=ordered].ql-indent-2 > .ql-ui:before{content:counter(list-2, lower-roman) '. '}@supports (counter-set:none){.ql-editor li[data-list].ql-indent-2{counter-set:list-3 list-4 list-5 list-6 list-7 list-8 list-9}}@supports not (counter-set:none){.ql-editor li[data-list].ql-indent-2{counter-reset:list-3 list-4 list-5 list-6 list-7 list-8 list-9}}.ql-editor li[data-list=ordered].ql-indent-3{counter-increment:list-3}.ql-editor li[data-list=ordered].ql-indent-3 > .ql-ui:before{content:counter(list-3, decimal) '. '}@supports (counter-set:none){.ql-editor li[data-list].ql-indent-3{counter-set:list-4 list-5 list-6 list-7 list-8 list-9}}@supports not (counter-set:none){.ql-editor li[data-list].ql-indent-3{counter-reset:list-4 list-5 list-6 list-7 list-8 list-9}}.ql-editor li[data-list=ordered].ql-indent-4{counter-increment:list-4}.ql-editor li[data-list=ordered].ql-indent-4 > .ql-ui:before{content:counter(list-4, lower-alpha) '. '}@supports (counter-set:none){.ql-editor li[data-list].ql-indent-4{counter-set:list-5 list-6 list-7 list-8 list-9}}@supports not (counter-set:none){.ql-editor li[data-list].ql-indent-4{counter-reset:list-5 list-6 list-7 list-8 list-9}}.ql-editor li[data-list=ordered].ql-indent-5{counter-increment:list-5}.ql-editor li[data-list=ordered].ql-indent-5 > .ql-ui:before{content:counter(list-5, lower-roman) '. '}@supports (counter-set:none){.ql-editor li[data-list].ql-indent-5{counter-set:list-6 list-7 list-8 list-9}}@supports not (counter-set:none){.ql-editor li[data-list].ql-indent-5{counter-reset:list-6 list-7 list-8 list-9}}.ql-editor li[data-list=ordered].ql-indent-6{counter-increment:list-6}.ql-editor li[data-list=ordered].ql-indent-6 > .ql-ui:before{content:counter(list-6, decimal) '. '}@supports (counter-set:none){.ql-editor li[data-list].ql-indent-6{counter-set:list-7 list-8 list-9}}@supports not (counter-set:none){.ql-editor li[data-list].ql-indent-6{counter-reset:list-7 list-8 list-9}}.ql-editor li[data-list=ordered].ql-indent-7{counter-increment:list-7}.ql-editor li[data-list=ordered].ql-indent-7 > .ql-ui:before{content:counter(list-7, lower-alpha) '. '}@supports (counter-set:none){.ql-editor li[data-list].ql-indent-7{counter-set:list-8 list-9}}@supports not (counter-set:none){.ql-editor li[data-list].ql-indent-7{counter-reset:list-8 list-9}}.ql-editor li[data-list=ordered].ql-indent-8{counter-increment:list-8}.ql-editor li[data-list=ordered].ql-indent-8 > .ql-ui:before{content:counter(list-8, lower-roman) '. '}@supports (counter-set:none){.ql-editor li[data-list].ql-indent-8{counter-set:list-9}}@supports not (counter-set:none){.ql-editor li[data-list].ql-indent-8{counter-reset:list-9}}.ql-editor li[data-list=ordered].ql-indent-9{counter-increment:list-9}.ql-editor li[data-list=ordered].ql-indent-9 > .ql-ui:before{content:counter(list-9, decimal) '. '}.ql-editor .ql-indent-1:not(.ql-direction-rtl){padding-left:3em}.ql-editor li.ql-indent-1:not(.ql-direction-rtl){padding-left:4.5em}.ql-editor .ql-indent-1.ql-direction-rtl.ql-align-right{padding-right:3em}.ql-editor li.ql-indent-1.ql-direction-rtl.ql-align-right{padding-right:4.5em}.ql-editor .ql-indent-2:not(.ql-direction-rtl){padding-left:6em}.ql-editor li.ql-indent-2:not(.ql-direction-rtl){padding-left:7.5em}.ql-editor .ql-indent-2.ql-direction-rtl.ql-align-right{padding-right:6em}.ql-editor li.ql-indent-2.ql-direction-rtl.ql-align-right{padding-right:7.5em}.ql-editor .ql-indent-3:not(.ql-direction-rtl){padding-left:9em}.ql-editor li.ql-indent-3:not(.ql-direction-rtl){padding-left:10.5em}.ql-editor .ql-indent-3.ql-direction-rtl.ql-align-right{padding-right:9em}.ql-editor li.ql-indent-3.ql-direction-rtl.ql-align-right{padding-right:10.5em}.ql-editor .ql-indent-4:not(.ql-direction-rtl){padding-left:12em}.ql-editor li.ql-indent-4:not(.ql-direction-rtl){padding-left:13.5em}.ql-editor .ql-indent-4.ql-direction-rtl.ql-align-right{padding-right:12em}.ql-editor li.ql-indent-4.ql-direction-rtl.ql-align-right{padding-right:13.5em}.ql-editor .ql-indent-5:not(.ql-direction-rtl){padding-left:15em}.ql-editor li.ql-indent-5:not(.ql-direction-rtl){padding-left:16.5em}.ql-editor .ql-indent-5.ql-direction-rtl.ql-align-right{padding-right:15em}.ql-editor li.ql-indent-5.ql-direction-rtl.ql-align-right{padding-right:16.5em}.ql-editor .ql-indent-6:not(.ql-direction-rtl){padding-left:18em}.ql-editor li.ql-indent-6:not(.ql-direction-rtl){padding-left:19.5em}.ql-editor .ql-indent-6.ql-direction-rtl.ql-align-right{padding-right:18em}.ql-editor li.ql-indent-6.ql-direction-rtl.ql-align-right{padding-right:19.5em}.ql-editor .ql-indent-7:not(.ql-direction-rtl){padding-left:21em}.ql-editor li.ql-indent-7:not(.ql-direction-rtl){padding-left:22.5em}.ql-editor .ql-indent-7.ql-direction-rtl.ql-align-right{padding-right:21em}.ql-editor li.ql-indent-7.ql-direction-rtl.ql-align-right{padding-right:22.5em}.ql-editor .ql-indent-8:not(.ql-direction-rtl){padding-left:24em}.ql-editor li.ql-indent-8:not(.ql-direction-rtl){padding-left:25.5em}.ql-editor .ql-indent-8.ql-direction-rtl.ql-align-right{padding-right:24em}.ql-editor li.ql-indent-8.ql-direction-rtl.ql-align-right{padding-right:25.5em}.ql-editor .ql-indent-9:not(.ql-direction-rtl){padding-left:27em}.ql-editor li.ql-indent-9:not(.ql-direction-rtl){padding-left:28.5em}.ql-editor .ql-indent-9.ql-direction-rtl.ql-align-right{padding-right:27em}.ql-editor li.ql-indent-9.ql-direction-rtl.ql-align-right{padding-right:28.5em}.ql-editor li.ql-direction-rtl{padding-right:1.5em}.ql-editor li.ql-direction-rtl > .ql-ui:before{margin-left:.3em;margin-right:-1.5em;text-align:left}.ql-editor table{table-layout:fixed;width:100%}.ql-editor table td{outline:none}.ql-editor .ql-code-block-container{font-family:monospace}.ql-editor .ql-video{display:block;max-width:100%}.ql-editor .ql-video.ql-align-center{margin:0 auto}.ql-editor .ql-video.ql-align-right{margin:0 0 0 auto}.ql-editor .ql-bg-black{background-color:#000}.ql-editor .ql-bg-red{background-color:#e60000}.ql-editor .ql-bg-orange{background-color:#f90}.ql-editor .ql-bg-yellow{background-color:#ff0}.ql-editor .ql-bg-green{background-color:#008a00}.ql-editor .ql-bg-blue{background-color:#06c}.ql-editor .ql-bg-purple{background-color:#93f}.ql-editor .ql-color-white{color:#fff}.ql-editor .ql-color-red{color:#e60000}.ql-editor .ql-color-orange{color:#f90}.ql-editor .ql-color-yellow{color:#ff0}.ql-editor .ql-color-green{color:#008a00}.ql-editor .ql-color-blue{color:#06c}.ql-editor .ql-color-purple{color:#93f}.ql-editor .ql-font-serif{font-family:Georgia,Times New Roman,serif}.ql-editor .ql-font-monospace{font-family:Monaco,Courier New,monospace}.ql-editor .ql-size-small{font-size:.75em}.ql-editor .ql-size-large{font-size:1.5em}.ql-editor .ql-size-huge{font-size:2.5em}.ql-editor .ql-direction-rtl{direction:rtl;text-align:inherit}.ql-editor .ql-align-center{text-align:center}.ql-editor .ql-align-justify{text-align:justify}.ql-editor .ql-align-right{text-align:right}.ql-editor .ql-ui{position:absolute}.ql-editor.ql-blank::before{color:rgba(0,0,0,0.6);content:attr(data-placeholder);font-style:italic;left:15px;pointer-events:none;position:absolute;right:15px}.ql-snow.ql-toolbar:after,.ql-snow .ql-toolbar:after{clear:both;content:'';display:table}.ql-snow.ql-toolbar button,.ql-snow .ql-toolbar button{background:none;border:none;cursor:pointer;display:inline-block;float:left;height:24px;padding:3px 5px;width:28px}.ql-snow.ql-toolbar button svg,.ql-snow .ql-toolbar button svg{float:left;height:100%}.ql-snow.ql-toolbar button:active:hover,.ql-snow .ql-toolbar button:active:hover{outline:none}.ql-snow.ql-toolbar input.ql-image[type=file],.ql-snow .ql-toolbar input.ql-image[type=file]{display:none}.ql-snow.ql-toolbar button:hover,.ql-snow .ql-toolbar button:hover,.ql-snow.ql-toolbar button:focus,.ql-snow .ql-toolbar button:focus,.ql-snow.ql-toolbar button.ql-active,.ql-snow .ql-toolbar button.ql-active,.ql-snow.ql-toolbar .ql-picker-label:hover,.ql-snow .ql-toolbar .ql-picker-label:hover,.ql-snow.ql-toolbar .ql-picker-label.ql-active,.ql-snow .ql-toolbar .ql-picker-label.ql-active,.ql-snow.ql-toolbar .ql-picker-item:hover,.ql-snow .ql-toolbar .ql-picker-item:hover,.ql-snow.ql-toolbar .ql-picker-item.ql-selected,.ql-snow .ql-toolbar .ql-picker-item.ql-selected{color:#06c}.ql-snow.ql-toolbar button:hover .ql-fill,.ql-snow .ql-toolbar button:hover .ql-fill,.ql-snow.ql-toolbar button:focus .ql-fill,.ql-snow .ql-toolbar button:focus .ql-fill,.ql-snow.ql-toolbar button.ql-active .ql-fill,.ql-snow .ql-toolbar button.ql-active .ql-fill,.ql-snow.ql-toolbar .ql-picker-label:hover .ql-fill,.ql-snow .ql-toolbar .ql-picker-label:hover .ql-fill,.ql-snow.ql-toolbar .ql-picker-label.ql-active .ql-fill,.ql-snow .ql-toolbar .ql-picker-label.ql-active .ql-fill,.ql-snow.ql-toolbar .ql-picker-item:hover .ql-fill,.ql-snow .ql-toolbar .ql-picker-item:hover .ql-fill,.ql-snow.ql-toolbar .ql-picker-item.ql-selected .ql-fill,.ql-snow .ql-toolbar .ql-picker-item.ql-selected .ql-fill,.ql-snow.ql-toolbar button:hover .ql-stroke.ql-fill,.ql-snow .ql-toolbar button:hover .ql-stroke.ql-fill,.ql-snow.ql-toolbar button:focus .ql-stroke.ql-fill,.ql-snow .ql-toolbar button:focus .ql-stroke.ql-fill,.ql-snow.ql-toolbar button.ql-active .ql-stroke.ql-fill,.ql-snow .ql-toolbar button.ql-active .ql-stroke.ql-fill,.ql-snow.ql-toolbar .ql-picker-label:hover .ql-stroke.ql-fill,.ql-snow .ql-toolbar .ql-picker-label:hover .ql-stroke.ql-fill,.ql-snow.ql-toolbar .ql-picker-label.ql-active .ql-stroke.ql-fill,.ql-snow .ql-toolbar .ql-picker-label.ql-active .ql-stroke.ql-fill,.ql-snow.ql-toolbar .ql-picker-item:hover .ql-stroke.ql-fill,.ql-snow .ql-toolbar .ql-picker-item:hover .ql-stroke.ql-fill,.ql-snow.ql-toolbar .ql-picker-item.ql-selected .ql-stroke.ql-fill,.ql-snow .ql-toolbar .ql-picker-item.ql-selected .ql-stroke.ql-fill{fill:#06c}.ql-snow.ql-toolbar button:hover .ql-stroke,.ql-snow .ql-toolbar button:hover .ql-stroke,.ql-snow.ql-toolbar button:focus .ql-stroke,.ql-snow .ql-toolbar button:focus .ql-stroke,.ql-snow.ql-toolbar button.ql-active .ql-stroke,.ql-snow .ql-toolbar button.ql-active .ql-stroke,.ql-snow.ql-toolbar .ql-picker-label:hover .ql-stroke,.ql-snow .ql-toolbar .ql-picker-label:hover .ql-stroke,.ql-snow.ql-toolbar .ql-picker-label.ql-active .ql-stroke,.ql-snow .ql-toolbar .ql-picker-label.ql-active .ql-stroke,.ql-snow.ql-toolbar .ql-picker-item:hover .ql-stroke,.ql-snow .ql-toolbar .ql-picker-item:hover .ql-stroke,.ql-snow.ql-toolbar .ql-picker-item.ql-selected .ql-stroke,.ql-snow .ql-toolbar .ql-picker-item.ql-selected .ql-stroke,.ql-snow.ql-toolbar button:hover .ql-stroke-miter,.ql-snow .ql-toolbar button:hover .ql-stroke-miter,.ql-snow.ql-toolbar button:focus .ql-stroke-miter,.ql-snow .ql-toolbar button:focus .ql-stroke-miter,.ql-snow.ql-toolbar button.ql-active .ql-stroke-miter,.ql-snow .ql-toolbar button.ql-active .ql-stroke-miter,.ql-snow.ql-toolbar .ql-picker-label:hover .ql-stroke-miter,.ql-snow .ql-toolbar .ql-picker-label:hover .ql-stroke-miter,.ql-snow.ql-toolbar .ql-picker-label.ql-active .ql-stroke-miter,.ql-snow .ql-toolbar .ql-picker-label.ql-active .ql-stroke-miter,.ql-snow.ql-toolbar .ql-picker-item:hover .ql-stroke-miter,.ql-snow .ql-toolbar .ql-picker-item:hover .ql-stroke-miter,.ql-snow.ql-toolbar .ql-picker-item.ql-selected .ql-stroke-miter,.ql-snow .ql-toolbar .ql-picker-item.ql-selected .ql-stroke-miter{stroke:#06c}@media (pointer:coarse){.ql-snow.ql-toolbar button:hover:not(.ql-active),.ql-snow .ql-toolbar button:hover:not(.ql-active){color:#444}.ql-snow.ql-toolbar button:hover:not(.ql-active) .ql-fill,.ql-snow .ql-toolbar button:hover:not(.ql-active) .ql-fill,.ql-snow.ql-toolbar button:hover:not(.ql-active) .ql-stroke.ql-fill,.ql-snow .ql-toolbar button:hover:not(.ql-active) .ql-stroke.ql-fill{fill:#444}.ql-snow.ql-toolbar button:hover:not(.ql-active) .ql-stroke,.ql-snow .ql-toolbar button:hover:not(.ql-active) .ql-stroke,.ql-snow.ql-toolbar button:hover:not(.ql-active) .ql-stroke-miter,.ql-snow .ql-toolbar button:hover:not(.ql-active) .ql-stroke-miter{stroke:#444}}.ql-snow{box-sizing:border-box}.ql-snow *{box-sizing:border-box}.ql-snow .ql-hidden{display:none}.ql-snow .ql-out-bottom,.ql-snow .ql-out-top{visibility:hidden}.ql-snow .ql-tooltip{position:absolute;transform:translateY(10px)}.ql-snow .ql-tooltip a{cursor:pointer;text-decoration:none}.ql-snow .ql-tooltip.ql-flip{transform:translateY(-10px)}.ql-snow .ql-formats{display:inline-block;vertical-align:middle}.ql-snow .ql-formats:after{clear:both;content:'';display:table}.ql-snow .ql-stroke{fill:none;stroke:#444;stroke-linecap:round;stroke-linejoin:round;stroke-width:2}.ql-snow .ql-stroke-miter{fill:none;stroke:#444;stroke-miterlimit:10;stroke-width:2}.ql-snow .ql-fill,.ql-snow .ql-stroke.ql-fill{fill:#444}.ql-snow .ql-empty{fill:none}.ql-snow .ql-even{fill-rule:evenodd}.ql-snow .ql-thin,.ql-snow .ql-stroke.ql-thin{stroke-width:1}.ql-snow .ql-transparent{opacity:.4}.ql-snow .ql-direction svg:last-child{display:none}.ql-snow .ql-direction.ql-active svg:last-child{display:inline}.ql-snow .ql-direction.ql-active svg:first-child{display:none}.ql-snow .ql-editor h1{font-size:2em}.ql-snow .ql-editor h2{font-size:1.5em}.ql-snow .ql-editor h3{font-size:1.17em}.ql-snow .ql-editor h4{font-size:1em}.ql-snow .ql-editor h5{font-size:.83em}.ql-snow .ql-editor h6{font-size:.67em}.ql-snow .ql-editor a{text-decoration:underline}.ql-snow .ql-editor blockquote{border-left:4px solid #ccc;margin-bottom:5px;margin-top:5px;padding-left:16px}.ql-snow .ql-editor code,.ql-snow .ql-editor .ql-code-block-container{background-color:#f0f0f0;border-radius:3px}.ql-snow .ql-editor .ql-code-block-container{margin-bottom:5px;margin-top:5px;padding:5px 10px}.ql-snow .ql-editor code{font-size:85%;padding:2px 4px}.ql-snow .ql-editor .ql-code-block-container{background-color:#23241f;color:#f8f8f2;overflow:visible}.ql-snow .ql-editor img{max-width:100%}.ql-snow .ql-picker{color:#444;display:inline-block;float:left;font-size:14px;font-weight:500;height:24px;position:relative;vertical-align:middle}.ql-snow .ql-picker-label{cursor:pointer;display:inline-block;height:100%;padding-left:8px;padding-right:2px;position:relative;width:100%}.ql-snow .ql-picker-label::before{display:inline-block;line-height:22px}.ql-snow .ql-picker-options{background-color:#fff;display:none;min-width:100%;padding:4px 8px;position:absolute;white-space:nowrap}.ql-snow .ql-picker-options .ql-picker-item{cursor:pointer;display:block;padding-bottom:5px;padding-top:5px}.ql-snow .ql-picker.ql-expanded .ql-picker-label{color:#ccc;z-index:2}.ql-snow .ql-picker.ql-expanded .ql-picker-label .ql-fill{fill:#ccc}.ql-snow .ql-picker.ql-expanded .ql-picker-label .ql-stroke{stroke:#ccc}.ql-snow .ql-picker.ql-expanded .ql-picker-options{display:block;margin-top:-1px;top:100%;z-index:1}.ql-snow .ql-color-picker,.ql-snow .ql-icon-picker{width:28px}.ql-snow .ql-color-picker .ql-picker-label,.ql-snow .ql-icon-picker .ql-picker-label{padding:2px 4px}.ql-snow .ql-color-picker .ql-picker-label svg,.ql-snow .ql-icon-picker .ql-picker-label svg{right:4px}.ql-snow .ql-icon-picker .ql-picker-options{padding:4px 0}.ql-snow .ql-icon-picker .ql-picker-item{height:24px;width:24px;padding:2px 4px}.ql-snow .ql-color-picker .ql-picker-options{padding:3px 5px;width:152px}.ql-snow .ql-color-picker .ql-picker-item{border:1px solid transparent;float:left;height:16px;margin:2px;padding:0;width:16px}.ql-snow .ql-picker:not(.ql-color-picker):not(.ql-icon-picker) svg{position:absolute;margin-top:-9px;right:0;top:50%;width:18px}.ql-snow .ql-picker.ql-header .ql-picker-label[data-label]:not([data-label=''])::before,.ql-snow .ql-picker.ql-font .ql-picker-label[data-label]:not([data-label=''])::before,.ql-snow .ql-picker.ql-size .ql-picker-label[data-label]:not([data-label=''])::before,.ql-snow .ql-picker.ql-header .ql-picker-item[data-label]:not([data-label=''])::before,.ql-snow .ql-picker.ql-font .ql-picker-item[data-label]:not([data-label=''])::before,.ql-snow .ql-picker.ql-size .ql-picker-item[data-label]:not([data-label=''])::before{content:attr(data-label)}.ql-snow .ql-picker.ql-header{width:98px}.ql-snow .ql-picker.ql-header .ql-picker-label::before,.ql-snow .ql-picker.ql-header .ql-picker-item::before{content:'Normal'}.ql-snow .ql-picker.ql-header .ql-picker-label[data-value="1"]::before,.ql-snow .ql-picker.ql-header .ql-picker-item[data-value="1"]::before{content:'Heading 1'}.ql-snow .ql-picker.ql-header .ql-picker-label[data-value="2"]::before,.ql-snow .ql-picker.ql-header .ql-picker-item[data-value="2"]::before{content:'Heading 2'}.ql-snow .ql-picker.ql-header .ql-picker-label[data-value="3"]::before,.ql-snow .ql-picker.ql-header .ql-picker-item[data-value="3"]::before{content:'Heading 3'}.ql-snow .ql-picker.ql-header .ql-picker-label[data-value="4"]::before,.ql-snow .ql-picker.ql-header .ql-picker-item[data-value="4"]::before{content:'Heading 4'}.ql-snow .ql-picker.ql-header .ql-picker-label[data-value="5"]::before,.ql-snow .ql-picker.ql-header .ql-picker-item[data-value="5"]::before{content:'Heading 5'}.ql-snow .ql-picker.ql-header .ql-picker-label[data-value="6"]::before,.ql-snow .ql-picker.ql-header .ql-picker-item[data-value="6"]::before{content:'Heading 6'}.ql-snow .ql-picker.ql-header .ql-picker-item[data-value="1"]::before{font-size:2em}.ql-snow .ql-picker.ql-header .ql-picker-item[data-value="2"]::before{font-size:1.5em}.ql-snow .ql-picker.ql-header .ql-picker-item[data-value="3"]::before{font-size:1.17em}.ql-snow .ql-picker.ql-header .ql-picker-item[data-value="4"]::before{font-size:1em}.ql-snow .ql-picker.ql-header .ql-picker-item[data-value="5"]::before{font-size:.83em}.ql-snow .ql-picker.ql-header .ql-picker-item[data-value="6"]::before{font-size:.67em}.ql-snow .ql-picker.ql-font{width:108px}.ql-snow .ql-picker.ql-font .ql-picker-label::before,.ql-snow .ql-picker.ql-font .ql-picker-item::before{content:'Sans Serif'}.ql-snow .ql-picker.ql-font .ql-picker-label[data-value=serif]::before,.ql-snow .ql-picker.ql-font .ql-picker-item[data-value=serif]::before{content:'Serif'}.ql-snow .ql-picker.ql-font .ql-picker-label[data-value=monospace]::before,.ql-snow .ql-picker.ql-font .ql-picker-item[data-value=monospace]::before{content:'Monospace'}.ql-snow .ql-picker.ql-font .ql-picker-item[data-value=serif]::before{font-family:Georgia,Times New Roman,serif}.ql-snow .ql-picker.ql-font .ql-picker-item[data-value=monospace]::before{font-family:Monaco,Courier New,monospace}.ql-snow .ql-picker.ql-size{width:98px}.ql-snow .ql-picker.ql-size .ql-picker-label::before,.ql-snow .ql-picker.ql-size .ql-picker-item::before{content:'Normal'}.ql-snow .ql-picker.ql-size .ql-picker-label[data-value=small]::before,.ql-snow .ql-picker.ql-size .ql-picker-item[data-value=small]::before{content:'Small'}.ql-snow .ql-picker.ql-size .ql-picker-label[data-value=large]::before,.ql-snow .ql-picker.ql-size .ql-picker-item[data-value=large]::before{content:'Large'}.ql-snow .ql-picker.ql-size .ql-picker-label[data-value=huge]::before,.ql-snow .ql-picker.ql-size .ql-picker-item[data-value=huge]::before{content:'Huge'}.ql-snow .ql-picker.ql-size .ql-picker-item[data-value=small]::before{font-size:10px}.ql-snow .ql-picker.ql-size .ql-picker-item[data-value=large]::before{font-size:18px}.ql-snow .ql-picker.ql-size .ql-picker-item[data-value=huge]::before{font-size:32px}.ql-snow .ql-color-picker.ql-background .ql-picker-item{background-color:#fff}.ql-snow .ql-color-picker.ql-color .ql-picker-item{background-color:#000}.ql-code-block-container{position:relative}.ql-code-block-container .ql-ui{right:5px;top:5px}.ql-toolbar.ql-snow{border:1px solid #ccc;box-sizing:border-box;font-family:'Helvetica Neue','Helvetica','Arial',sans-serif;padding:8px}.ql-toolbar.ql-snow .ql-formats{margin-right:15px}.ql-toolbar.ql-snow .ql-picker-label{border:1px solid transparent}.ql-toolbar.ql-snow .ql-picker-options{border:1px solid transparent;box-shadow:rgba(0,0,0,0.2) 0 2px 8px}.ql-toolbar.ql-snow .ql-picker.ql-expanded .ql-picker-label{border-color:#ccc}.ql-toolbar.ql-snow .ql-picker.ql-expanded .ql-picker-options{border-color:#ccc}.ql-toolbar.ql-snow .ql-color-picker .ql-picker-item.ql-selected,.ql-toolbar.ql-snow .ql-color-picker .ql-picker-item:hover{border-color:#000}.ql-toolbar.ql-snow + .ql-container.ql-snow{border-top:0}.ql-snow .ql-tooltip{background-color:#fff;border:1px solid #ccc;box-shadow:0 0 5px #ddd;color:#444;padding:5px 12px;white-space:nowrap}.ql-snow .ql-tooltip::before{content:"Visit URL:";line-height:26px;margin-right:8px}.ql-snow .ql-tooltip input[type=text]{display:none;border:1px solid #ccc;font-size:13px;height:26px;margin:0;padding:3px 5px;width:170px}.ql-snow .ql-tooltip a.ql-preview{display:inline-block;max-width:200px;overflow-x:hidden;text-overflow:ellipsis;vertical-align:top}.ql-snow .ql-tooltip a.ql-action::after{border-right:1px solid #ccc;content:'Edit';margin-left:16px;padding-right:8px}.ql-snow .ql-tooltip a.ql-remove::before{content:'Remove';margin-left:8px}.ql-snow .ql-tooltip a{line-height:26px}.ql-snow .ql-tooltip.ql-editing a.ql-preview,.ql-snow .ql-tooltip.ql-editing a.ql-remove{display:none}.ql-snow .ql-tooltip.ql-editing input[type=text]{display:inline-block}.ql-snow .ql-tooltip.ql-editing a.ql-action::after{border-right:0;content:'Save';padding-right:0}.ql-snow .ql-tooltip[data-mode=link]::before{content:"Enter link:"}.ql-snow .ql-tooltip[data-mode=formula]::before{content:"Enter formula:"}.ql-snow .ql-tooltip[data-mode=video]::before{content:"Enter video:"}.ql-snow a{color:#06c}.ql-container.ql-snow{border:1px solid #ccc}
+
+/*# sourceMappingURL=quill.snow.css.map*/
+/*!*********************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/components/ShortCodeInput/styles.scss ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************************************/
+.gemcrm-shortcode {
+  position: relative;
+  width: 100%;
+}
+.gemcrm-shortcode__input {
+  width: 100%;
+  padding: 10px 40px 10px 10px;
+  box-sizing: border-box;
+}
+.gemcrm-shortcode__button {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  border: none;
+  background: none;
+  font-size: 20px;
+  cursor: pointer;
+  line-height: 1;
+}
+.gemcrm-shortcode__popup {
+  position: absolute;
+  top: 42px;
+  right: 0;
+  width: 250px;
+  border: 1px solid #ddd;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+  height: 250px;
+  overflow: auto;
+  padding: 8px;
+  border-radius: 8px;
+}
+.gemcrm-shortcode__item {
+  padding: 8px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid var(--gemcrm-border-color);
+}
+.gemcrm-shortcode__item:hover {
+  background-color: #f5f5f5;
+}
+/*!*********************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/containers/pages/Settings/Tabs/ComplianceSettings/styles.scss ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.role-switch [data-part=label] {
+  color: #555;
+  transition: color 0.2s ease;
+}
+.role-switch[data-state=checked] [data-part=label] {
+  color: var(--gemcrm-primary-color);
+}
+/*!***************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/containers/pages/Settings/Tabs/CustomFields/styles.scss ***!
+  \***************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.role-switch [data-part=label] {
+  color: #555;
+  transition: color 0.2s ease;
+}
+.role-switch[data-state=checked] [data-part=label] {
+  color: var(--gemcrm-primary-color);
+}
+/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/containers/pages/Settings/Tabs/General/styles.scss ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************************************************/
+.role-switch [data-part=label] {
+  color: #555;
+  transition: color 0.2s ease;
+}
+.role-switch[data-state=checked] [data-part=label] {
+  color: var(--gemcrm-primary-color);
+}
+/*!********************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/containers/pages/Settings/Tabs/DoubleOptSettings/styles.scss ***!
+  \********************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.radio-item {
+  cursor: pointer;
+}
+.radio-item .radio-text {
+  color: #4b5563;
+  font-size: 12px;
+}
+.radio-item[data-state=checked] .radio-text {
+  color: #2563eb;
+}
+/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/containers/pages/Automations/AutomationFunnel/ListAppliedModal/styles.scss ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.gemcrm-textarea-field {
+  border: 0.5px solid var(--gemcrm-border-color);
+  outline: none;
+  box-shadow: none;
+}
+.gemcrm-textarea-field:focus, .gemcrm-textarea-field:focus-visible {
+  border: 0.5px solid var(--gemcrm-primary-color);
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.radio-item {
+  cursor: pointer;
+}
+.radio-item .radio-text {
+  color: #4b5563;
+  font-size: 10px;
+}
+.radio-item[data-state=checked] .radio-text {
+  color: #2563eb;
+}
+/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/containers/pages/Campaigns/EmailCampaignForm/Steps/SubjectSetting/styles.scss ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.role-switch [data-part=label] {
+  color: #555;
+  transition: color 0.2s ease;
+}
+.role-switch[data-state=checked] [data-part=label] {
+  color: var(--gemcrm-font-color);
+}
+/*!************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/containers/pages/Campaigns/EmailCampaignForm/Steps/ScheduleEmail/styles.scss ***!
+  \************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.radio-item {
+  cursor: pointer;
+}
+.radio-item .radio-text {
+  color: var(--gemcrm-font-color);
+  font-size: 14px;
+  font-weight: 500;
+}
+.radio-item[data-state=checked] .radio-text {
+  color: var(--gemcrm-primary-color);
+}
+
+.gemcrm-shceduled {
+  margin-top: 8px;
+  padding: 6px 8px;
+  border: 1px solid var(--gemcrm-border-color);
+  border-radius: 4px;
+}
+/*!*******************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./dev_gemcrm/components/Notification/styles.scss ***!
+  \*******************************************************************************************************************************************************************************************************************************************************************************************************/
+.gemcrm-notification {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 10px 16px;
+  box-shadow: 0px 12px 72px -8px rgba(16, 24, 40, 0.25);
+  border-radius: 4px;
+  min-width: 400px;
+  z-index: 99999;
+  background: #fff;
+}
+.gemcrm-notification--success {
+  background: #00AD6B;
+  color: #fff;
+}
+.gemcrm-notification--dashboard {
+  position: fixed;
+  left: 40%;
+  transform: translateX(-50%);
+  bottom: 35px;
+}
+.gemcrm-notification--dashboard .gemcrm-btn {
+  background: transparent;
+}
+.gemcrm-notification--lesson {
+  position: fixed;
+  left: 40%;
+  transform: translateX(-50%);
+  bottom: 35px;
+  padding: 20px 32px;
+}
+.gemcrm-notification--lesson .gemcrm-btn--bg-red {
+  padding: 4px !important;
+}
+.gemcrm-notification--info {
+  background: #7B68EE;
+  color: #fff;
+}
+.gemcrm-notification--warning {
+  background: #FDB022;
+  color: #fff;
+}
+.gemcrm-notification--error {
+  background: #FF4D4D;
+  color: #fff;
+}
+.gemcrm-notification .gemcrm-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.gemcrm-notification .gemcrm-icon--check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.gemcrm-notification .gemcrm-icon--check::before {
+  font-size: 20px;
+  color: #f8f8f8;
+}
+.gemcrm-notification .gemcrm-icon--success {
+  background: #00AD6B;
+}
+.gemcrm-notification .gemcrm-icon--info {
+  background: #7B68EE;
+}
+.gemcrm-notification .gemcrm-icon--warning {
+  background: #FDB022;
+}
+.gemcrm-notification .gemcrm-icon--error {
+  background: #FFEDED;
+}
+.gemcrm-notification .gemcrm-icon--notification {
+  font-size: 25px;
+}
+.gemcrm-notification .gemcrm-icon--information {
+  font-size: 22px;
+}
+.gemcrm-notification .gemcrm-icon--information::before {
+  color: #fff;
+}
+.gemcrm-notification .gemcrm-icon--information-error {
+  font-size: 22px;
+}
+.gemcrm-notification .gemcrm-btn {
+  padding: 12px 0;
+}
+.gemcrm-notification .gemcrm-btn .gemcrm-icon--close {
+  background: transparent;
+}
+.gemcrm-notification .gemcrm-btn .gemcrm-icon--close::before {
+  color: #fff;
+}
+.gemcrm-notification__message {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  margin: 0;
+}
+
+@media screen and (max-width: 485px) {
+  .gemcrm-notification {
+    min-width: 90%;
+  }
+}
+.gemcrm-status {
+  align-items: center;
+  border-radius: 45px;
+  display: flex;
+  font-size: 14px;
+  font-weight: 400;
+  gap: 10px;
+  justify-content: center;
+  line-height: 16px;
+  min-width: 50px;
+  padding: 8px 20px;
+  text-align: center;
+  text-transform: capitalize;
+}
+.gemcrm-status--passed {
+  background: rgba(22, 163, 74, 0.1);
+  color: #16A34A;
+}
+.gemcrm-status--failed {
+  background: rgba(220, 38, 38, 0.1);
+  color: #DC2626;
+}
+.gemcrm-status--pending {
+  background: rgba(234, 179, 8, 0.1);
+  color: #EAB308;
+}
+/*!*********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/@wordpress/scripts/node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[3].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./assets/scss/backend.scss ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************/
+@charset "UTF-8";
+body {
+  background: #F7F7F7;
+}
+
+#wpcontent {
+  padding: 0;
+  padding-left: 0px !important;
+}
+
+#wpfooter #footer-left,
+#wpfooter #footer-upgrade {
+  color: var(--gemcrm-font-color);
+}
+
+#wpbody {
+  background: var(--gemcrm-body-background);
+  height: -moz-max-content;
+  height: max-content;
+  min-height: 100vh;
+}
+
+html.interface-interface-skeleton__html-container {
+  position: inherit !important;
+}
+
+#adminmenu .wp-submenu-wrap li.current > a {
+  color: #fff;
+  font-weight: 600;
+}
+#adminmenu .wp-submenu-wrap li.current > a .gemcrm-icon {
+  rotate: 90deg;
+  transition: rotate 0.2s ease;
+}
+#adminmenu .wp-submenu-wrap li:not(.current):focus {
+  color: rgba(240, 246, 252, 0.7) !important;
+}
+#adminmenu .wp-submenu-wrap li a .gemcrm-icon {
+  margin-left: auto;
+  margin-top: 4px;
+  float: right;
+}
+#adminmenu .wp-submenu-wrap li a .gemcrm-icon::before {
+  font-size: 8px;
+}
+#adminmenu .wp-submenu-wrap li ul.wp-submenu {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+#adminmenu .wp-submenu-wrap li ul.wp-submenu li {
+  position: relative;
+}
+#adminmenu .wp-submenu-wrap li ul.wp-submenu li a {
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 400;
+  color: rgba(240, 246, 252, 0.7) !important;
+  box-shadow: none;
+}
+#adminmenu .wp-submenu-wrap li ul.wp-submenu li a::before {
+  content: "↳";
+  padding: 0 2px;
+  color: rgba(240, 246, 252, 0.7);
+}
+#adminmenu .wp-submenu-wrap li ul.wp-submenu li a:hover {
+  font-weight: 400;
+  box-shadow: none;
+}
+#adminmenu .wp-submenu-wrap li ul.wp-submenu li a:focus {
+  color: rgba(240, 246, 252, 0.7) !important;
+}
+#adminmenu .wp-submenu-wrap li ul.wp-submenu li.current a {
+  color: #fff !important;
+  font-weight: 500;
+}
+#adminmenu .wp-submenu-wrap li ul.wp-submenu li.current a::before {
+  color: #E1E3EA;
+}
+
+.gemcrm-content-wrap {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--gemcrm-border-color);
+  border-radius: 4px;
+}
+
+.gemcrm-heading {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+  margin: 0 0 24px 0;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--gemcrm-border-color);
+}
+.gemcrm-title-subtitle {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+  margin: 0;
+}
+.gemcrm-title {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  margin: 0;
+}
+.gemcrm-sub-title {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  margin: 0;
+}
+
+.gemcrm-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+.gemcrm-flex-1 {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.gemcrm-flex-2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.gemcrm-flex-3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.gemcrm-column-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  width: 100%;
+}
+.gemcrm-row {
+  flex-direction: row;
+}
+.gemcrm-item-center {
+  display: flex;
+  justify-content: center;
+}
+.gemcrm-flex-g-1 {
+  gap: 4px;
+}
+.gemcrm-flex-g-2 {
+  gap: 8px;
+}
+.gemcrm-flex-g-3 {
+  gap: 12px;
+}
+.gemcrm-flex-g-4 {
+  gap: 16px;
+}
+.gemcrm-flex-g-6 {
+  gap: 24px;
+}
+.gemcrm-flex-justify-center {
+  justify-content: center;
+}
+.gemcrm-flex-justify-between {
+  justify-content: space-between;
+}
+.gemcrm-flex-justify-around {
+  justify-content: space-around;
+}
+.gemcrm-flex-align-center {
+  align-items: center;
+}
+.gemcrm-flex-align-start {
+  align-items: center;
+}
+.gemcrm-flex-align-end {
+  align-items: center;
+}
+.gemcrm-inline-flex {
+  display: inline-flex;
+}
+.gemcrm-grid {
+  display: grid;
+}
+.gemcrm-inline-grid {
+  display: inline-grid;
+}
+
+.gemcrm-input {
+  border: 1px solid var(--gemcrm-border-color) !important;
+  height: 40px;
+  width: 100%;
+  padding: 0 12px;
+  border-radius: 4px;
+  position: relative;
+}
+.gemcrm-input:hover, .gemcrm-input:focus {
+  border: 1px solid var(--gemcrm-primary-color) !important;
+  box-shadow: none !important;
+  outline: none;
+}
+.gemcrm-input--error {
+  border-color: rgb(255, 0, 0) !important;
+}
+.gemcrm-input-w-120 {
+  width: 120px;
+}
+
+.gemcrm-m-0 {
+  margin: 0;
+}
+.gemcrm-mb-0 {
+  margin-bottom: 0;
+}
+.gemcrm-mb-1 {
+  margin-bottom: 4px;
+}
+.gemcrm-mb-2 {
+  margin-bottom: 8px;
+}
+.gemcrm-mb-3 {
+  margin-bottom: 12px;
+}
+.gemcrm-mb-4 {
+  margin-bottom: 16px;
+}
+.gemcrm-mb-6 {
+  margin-bottom: 24px;
+}
+.gemcrm-mt-1 {
+  margin-top: 4px;
+}
+.gemcrm-mt-6 {
+  margin-top: 24px;
+}
+.gemcrm-mt-2 {
+  margin-top: 8px;
+}
+.gemcrm-mt-4 {
+  margin-top: 16px;
+}
+.gemcrm-mt-4 {
+  margin-left: 8px;
+}
+.gemcrm-mtb-6 {
+  margin: 24px 0;
+}
+.gemcrm-p-0 {
+  padding: 0;
+}
+
+.gemcrm-warning {
+  color: #FF4D4D;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+.gemcrm-warning-text {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 8px;
+  font-size: 12px;
+  border: 1px solid #FDB022;
+}
+.gemcrm-warning-text p {
+  margin: 0;
+}
+.gemcrm-warning-text .gemcrm-icon::before {
+  color: #FDB022;
+  font-size: 16px;
+}
+
+.gemcrm-w-125 {
+  width: 125px;
+}
+.gemcrm-w-100 {
+  width: 100%;
+}
+.gemcrm-w-60 {
+  width: 60%;
+}
+.gemcrm-w-50 {
+  width: 50%;
+}
+.gemcrm-w-40 {
+  width: 40%;
+}
+.gemcrm-w-30 {
+  width: 30%;
+}
+.gemcrm-w-25 {
+  width: 25%;
+}
+.gemcrm-w-70 {
+  width: 70%;
+}
+.gemcrm-w-75 {
+  width: 75%;
+}
+
+.gemcrm-bdr-t-4 {
+  border-top: 1px solid var(--gemcrm-border-color);
+  margin-top: 16px;
+  padding-top: 16px;
+}
+
+.gemcrm-select {
+  min-width: 150px;
+}
+.gemcrm-select .gemcrm-react-select__control {
+  border: 1px solid var(--gemcrm-border-color);
+  border-radius: 5px;
+  box-shadow: none;
+}
+.gemcrm-select .gemcrm-react-select__control .gemcrm-react-select__input-container .gemcrm-react-select__input {
+  box-shadow: none;
+  height: 100%;
+}
+.gemcrm-select--w-100 {
+  width: 100%;
+}
+
+.gemcrm-radio-option input[type=radio] {
+  margin: 0;
+}
+
+.gemcrm-custom-radio input[type=radio] {
+  display: none;
+}
+.gemcrm-custom-radio--mod {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid #DEDEDE;
+  background-color: transparent;
+  display: inline-block;
+  position: relative;
+  transition: border-color 0.2s ease-in-out;
+}
+.gemcrm-custom-radio input[type=radio]:checked + .gemcrm-custom-radio--mod {
+  width: 10px;
+  height: 10px;
+  border: 5px solid var(--gemcrm-primary-color);
+}
+.gemcrm-custom-radio input[type=radio]:checked + .gemcrm-custom-radio--mod::after {
+  opacity: 1;
+}
+
+.gemcrm-ai-generate--item-wrap {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.ql-editor i,
+.ql-editor em {
+  font-style: italic;
+}
+
+:root {
+  --gemcrm-font: "Roboto", sans-serif;
+  --gemcrm-primary-color: #006BFF;
+  --gemcrm-border-color: #CBD1D7;
+  --gemcrm-body-background: #F6F7F8;
+  --gemcrm-background: #FFFFFF;
+  --gemcrm-font-color: #141A24;
+  --gemcrm-secondary-color: #F6F7F8;
+  --gemcrm-warn-muted: #738496;
+  --gemcrm-placing: #F15B50;
+  --gemcrm-placeholder: #A2ADB9;
+  --gemcrm-shadow: 0 0 1px 0 rgba(20, 26, 36, 0.20), 0 1px 2px 0 rgba(20, 26, 36, 0.10);
+  --gemcrm-gray: #F6F7F8;
+}
+
+html.interface-interface-skeleton__html-container {
+  position: inherit !important;
+}
+
+.gemcrm-admin-content {
+  margin-left: -20px;
+  background: var(--gemcrm-secondary-color);
+  min-height: 100vh;
+  padding-bottom: 100px;
+}
+
+.gemcrm-page-content {
+  max-width: 1250px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.gemcrm-inner-page-content {
+  max-width: 1250px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 24px;
+  border-radius: 4px;
+  box-sizing: border-box;
+  overflow: hidden;
+  background: var(--gemcrm-background);
+  box-shadow: var(--gemcrm-shadow);
+}
+
+.gemcrm-count-cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 16px 0;
+  box-shadow: var(--gemcrm-shadow);
+  border-radius: 4px;
+  background: #fff;
+}
+
+.gemcrm-heading {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+  margin: 0 0 24px 0;
+  padding-bottom: 16px;
+}
+
+.gemcrm-title-subtitle {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+  margin: 0;
+}
+
+.gemcrm-title {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  margin: 0;
+}
+
+.gemcrm-sub-title {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  margin: 0;
+}
+
+.gemcrm-radio-label {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.gemcrm-item-center {
+  display: flex;
+  justify-content: center;
+}
+
+.gemcrm-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.gemcrm-input {
+  border: 1px solid var(--gemcrm-border-color) !important;
+  height: 40px;
+  width: 100%;
+  padding: 0 12px;
+  border-radius: 4px;
+  position: relative;
+}
+.gemcrm-input:hover, .gemcrm-input:focus {
+  border: 1px solid var(--gemcrm-primary-color) !important;
+  box-shadow: none !important;
+  outline: none;
+}
+.gemcrm-input--error {
+  border-color: rgb(255, 0, 0) !important;
+}
+.gemcrm-input--disabled {
+  border: 1px solid var(--gemcrm-border-color) !important;
+}
+
+.gemcrm-column-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  width: 100%;
+}
+
+.gemcrm-mb-6 {
+  margin-bottom: 24px;
+}
+
+.gemcrm-m-0 {
+  margin: 0;
+}
+
+.gemcrm-mb-2 {
+  margin-bottom: 8px;
+}
+
+.gemcrm-mb-1 {
+  margin-bottom: 4px;
+}
+
+.gemcrm-mt-1 {
+  margin-top: 4px;
+}
+
+.gemcrm-mt-6 {
+  margin-top: 24px;
+}
+
+.gemcrm-mt-2 {
+  margin-top: 8px;
+}
+
+.gemcrm-mb-0 {
+  margin-bottom: 0;
+}
+
+.gemcrm-warning {
+  color: #FF4D4D;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.gemcrm-success-text {
+  color: #24A148;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.gemcrm-warning-text {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+.gemcrm-warning-text p {
+  margin: 0;
+}
+.gemcrm-warning-text .gemcrm-icon::before {
+  color: #FDB022;
+  font-size: 16px;
+}
+
+.gemcrm-p-0 {
+  padding: 0;
+}
+
+.gemcrm-custom-radio input[type=radio] {
+  display: none;
+}
+.gemcrm-custom-radio--mod {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 5px solid #DEDEDE;
+  background-color: transparent;
+  display: inline-block;
+  position: relative;
+  transition: border-color 0.2s ease-in-out;
+}
+.gemcrm-custom-radio input[type=radio]:checked + .gemcrm-custom-radio--mod {
+  width: 10px;
+  height: 10px;
+  border: 5px solid var(--gemcrm-primary-color);
+}
+.gemcrm-custom-radio input[type=radio]:checked + .gemcrm-custom-radio--mod::after {
+  opacity: 1;
+}
+
+@media all and (max-width: 1500px) {
+  .gemcrm-page-content {
+    max-width: 1170px;
+    padding: 0;
+  }
+}
+@media all and (max-width: 1300px) {
+  .gemcrm-page-content {
+    max-width: 1090px;
+    padding: 0 15px;
+  }
+}
+.gemcrm-content-wrap {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--gemcrm-border-color);
+  border-radius: 4px;
+}
+
+.gemcrm-heading {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+  margin: 0 0 24px 0;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--gemcrm-border-color);
+}
+.gemcrm-title-subtitle {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+  margin: 0;
+}
+.gemcrm-title {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  margin: 0;
+}
+.gemcrm-sub-title {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  margin: 0;
+}
+
+.gemcrm-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+.gemcrm-flex-1 {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.gemcrm-flex-2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.gemcrm-flex-3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.gemcrm-column-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  width: 100%;
+}
+.gemcrm-row {
+  flex-direction: row;
+}
+.gemcrm-item-center {
+  display: flex;
+  justify-content: center;
+}
+.gemcrm-flex-g-1 {
+  gap: 4px;
+}
+.gemcrm-flex-g-2 {
+  gap: 8px;
+}
+.gemcrm-flex-g-3 {
+  gap: 12px;
+}
+.gemcrm-flex-g-4 {
+  gap: 16px;
+}
+.gemcrm-flex-g-6 {
+  gap: 24px;
+}
+.gemcrm-flex-justify-center {
+  justify-content: center;
+}
+.gemcrm-flex-justify-between {
+  justify-content: space-between;
+}
+.gemcrm-flex-justify-around {
+  justify-content: space-around;
+}
+.gemcrm-flex-align-center {
+  align-items: center;
+}
+.gemcrm-flex-align-start {
+  align-items: center;
+}
+.gemcrm-flex-align-end {
+  align-items: center;
+}
+.gemcrm-inline-flex {
+  display: inline-flex;
+}
+.gemcrm-grid {
+  display: grid;
+}
+.gemcrm-inline-grid {
+  display: inline-grid;
+}
+
+.gemcrm-input {
+  border: 1px solid var(--gemcrm-border-color) !important;
+  height: 40px;
+  width: 100%;
+  padding: 0 12px;
+  border-radius: 4px;
+  position: relative;
+}
+.gemcrm-input:hover, .gemcrm-input:focus {
+  border: 1px solid var(--gemcrm-primary-color) !important;
+  box-shadow: none !important;
+  outline: none;
+}
+.gemcrm-input--error {
+  border-color: rgb(255, 0, 0) !important;
+}
+.gemcrm-input-w-120 {
+  width: 120px;
+}
+
+.gemcrm-m-0 {
+  margin: 0;
+}
+.gemcrm-mb-0 {
+  margin-bottom: 0;
+}
+.gemcrm-mb-1 {
+  margin-bottom: 4px;
+}
+.gemcrm-mb-2 {
+  margin-bottom: 8px;
+}
+.gemcrm-mb-3 {
+  margin-bottom: 12px;
+}
+.gemcrm-mb-4 {
+  margin-bottom: 16px;
+}
+.gemcrm-mb-6 {
+  margin-bottom: 24px;
+}
+.gemcrm-mt-1 {
+  margin-top: 4px;
+}
+.gemcrm-mt-6 {
+  margin-top: 24px;
+}
+.gemcrm-mt-2 {
+  margin-top: 8px;
+}
+.gemcrm-mt-4 {
+  margin-top: 16px;
+}
+.gemcrm-mt-4 {
+  margin-left: 8px;
+}
+.gemcrm-mtb-6 {
+  margin: 24px 0;
+}
+.gemcrm-p-0 {
+  padding: 0;
+}
+
+.gemcrm-warning {
+  color: #FF4D4D;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+.gemcrm-warning-text {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 8px;
+  font-size: 12px;
+  border: 1px solid #FDB022;
+}
+.gemcrm-warning-text p {
+  margin: 0;
+}
+.gemcrm-warning-text .gemcrm-icon::before {
+  color: #FDB022;
+  font-size: 16px;
+}
+
+.gemcrm-w-125 {
+  width: 125px;
+}
+.gemcrm-w-100 {
+  width: 100%;
+}
+.gemcrm-w-60 {
+  width: 60%;
+}
+.gemcrm-w-50 {
+  width: 50%;
+}
+.gemcrm-w-40 {
+  width: 40%;
+}
+.gemcrm-w-30 {
+  width: 30%;
+}
+.gemcrm-w-25 {
+  width: 25%;
+}
+.gemcrm-w-70 {
+  width: 70%;
+}
+.gemcrm-w-75 {
+  width: 75%;
+}
+
+.gemcrm-bdr-t-4 {
+  border-top: 1px solid var(--gemcrm-border-color);
+  margin-top: 16px;
+  padding-top: 16px;
+}
+
+.gemcrm-select {
+  min-width: 150px;
+}
+.gemcrm-select .gemcrm-react-select__control {
+  border: 1px solid var(--gemcrm-border-color);
+  border-radius: 5px;
+  box-shadow: none;
+}
+.gemcrm-select .gemcrm-react-select__control .gemcrm-react-select__input-container .gemcrm-react-select__input {
+  box-shadow: none;
+  height: 100%;
+}
+.gemcrm-select--w-100 {
+  width: 100%;
+}
+
+.gemcrm-radio-option input[type=radio] {
+  margin: 0;
+}
+
+.gemcrm-custom-radio input[type=radio] {
+  display: none;
+}
+.gemcrm-custom-radio--mod {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid #DEDEDE;
+  background-color: transparent;
+  display: inline-block;
+  position: relative;
+  transition: border-color 0.2s ease-in-out;
+}
+.gemcrm-custom-radio input[type=radio]:checked + .gemcrm-custom-radio--mod {
+  width: 10px;
+  height: 10px;
+  border: 5px solid var(--gemcrm-primary-color);
+}
+.gemcrm-custom-radio input[type=radio]:checked + .gemcrm-custom-radio--mod::after {
+  opacity: 1;
+}
+
+.gemcrm-ai-generate--item-wrap {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.ql-editor i,
+.ql-editor em {
+  font-style: italic;
+}
+
+.gemcrm-table {
+  background: #fff;
+  padding: 24px;
+}
+.gemcrm-table__sub-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--gemcrm-border-color);
+}
+.gemcrm-table__sub-header-left {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.gemcrm-table .gemcrm-table-flex-col {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.gemcrm-table__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 12px;
+}
+.gemcrm-table__footer-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.gemcrm-table__footer-pagination-per-page {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.gemcrm-table__footer-label {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 14px;
+  margin: 0;
+}
+.gemcrm-table .gemcrm-oops__text {
+  color: var(--gemcrm-font-color);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  margin: 0;
+  padding-top: 4px;
+  text-align: center;
+}
+.gemcrm-table .gemcrm-oops__heading {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 36px;
+  margin: 0;
+  padding-top: 12px;
+  text-align: center;
+  color: var(--gemcrm-font-color);
+}
+
+.gemcrm-react-modal--column-sorting .gemcrm-react-modal__content .gemcrm-table-column-sorting__top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+.gemcrm-react-modal--column-sorting .gemcrm-react-modal__content .gemcrm-table-column-sorting__top-bar .gemcrm-btn--reset-all {
+  padding: 0;
+  color: var(--gemcrm-primary-color);
+}
+.gemcrm-react-modal--column-sorting .gemcrm-react-modal__content .gemcrm-table__filter-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.gemcrm-react-modal--column-sorting .gemcrm-react-modal__content .gemcrm-table-filter-item-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.gemcrm-react-modal--column-sorting .gemcrm-react-modal__content .gemcrm-table-filter-item-title {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+.gemcrm-react-modal--column-sorting .gemcrm-react-modal__content .gemcrm-table__filter-checked-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #DEDEDE;
+  border-radius: 4px;
+  z-index: 9999;
+  pointer-events: none;
+}
+.gemcrm-react-modal--column-sorting .gemcrm-react-modal__content .gemcrm-table__filter-modal__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  border-top: 1px solid var(--gemcrm-border-color);
+  padding-top: 16px;
+  margin-top: 16px;
+}
+
+.gemcrm-table--all-campaigns .gemcrm-table-subheader, .gemcrm-table--recurring-email-table .gemcrm-table-subheader {
+  padding-right: 12px;
+}
+.gemcrm-table--contact-table .gemcrm-table__sub-header-left, .gemcrm-table--all-campaigns .gemcrm-table__sub-header-left, .gemcrm-table--recurring-email-table .gemcrm-table__sub-header-left, .gemcrm-table--template-table .gemcrm-table__sub-header-left {
+  width: 100%;
+}
+.gemcrm-table--contact-table .gemcrm-table-subheader, .gemcrm-table--all-campaigns .gemcrm-table-subheader, .gemcrm-table--recurring-email-table .gemcrm-table-subheader, .gemcrm-table--template-table .gemcrm-table-subheader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+}
+.gemcrm-table--contact-table .gemcrm-table-subheader-left,
+.gemcrm-table--contact-table .gemcrm-table-subheader-right, .gemcrm-table--all-campaigns .gemcrm-table-subheader-left,
+.gemcrm-table--all-campaigns .gemcrm-table-subheader-right, .gemcrm-table--recurring-email-table .gemcrm-table-subheader-left,
+.gemcrm-table--recurring-email-table .gemcrm-table-subheader-right, .gemcrm-table--template-table .gemcrm-table-subheader-left,
+.gemcrm-table--template-table .gemcrm-table-subheader-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.gemcrm-table--contact-emails-table {
+  padding: 0;
+}
+
+.gemcrm-select--width-full {
+  width: 100%;
+}
+.gemcrm-select--width-half {
+  width: 50%;
+}
+.gemcrm-select--65 {
+  width: 65px;
+}
+.gemcrm-select--120 {
+  width: 120px;
+}
+.gemcrm-select--136 {
+  width: 136px;
+}
+.gemcrm-select--140 {
+  width: 140px;
+}
+.gemcrm-select--150 {
+  width: 150px;
+}
+.gemcrm-select--164 {
+  width: 164px;
+}
+.gemcrm-select--214 {
+  width: 214px;
+}
+.gemcrm-select--200 {
+  width: 200px;
+}
+.gemcrm-select--250 {
+  width: 250px;
+}
+.gemcrm-select--300 {
+  width: 300px;
+}
+.gemcrm-select {
+  font-size: 14px;
+}
+.gemcrm-select .gemcrm-select__control {
+  border: 1px solid #CBD1D7;
+  background: #FFF;
+  border-radius: 4px;
+  box-shadow: none;
+}
+.gemcrm-select .gemcrm-select__control .gemcrm-select__input-container .gemcrm-select__input {
+  box-shadow: none;
+  height: 100%;
+  min-height: unset;
+}
+.gemcrm-select .gemcrm-select__control:hover {
+  border: 1px solid #CBD1D7;
+}
+.gemcrm-select .gemcrm-select__indicator-separator {
+  display: none;
+}
+.gemcrm-select--transparent .gemcrm-select__control {
+  border: none;
+}
+.gemcrm-select--transparent .gemcrm-select__placeholder {
+  font-size: 14px;
+  color: var(--gemcrm-font-color);
+  font-weight: 500;
+}
+.gemcrm-select--transparent .gemcrm-select__indicator-separator {
+  display: none;
+}
+.gemcrm-select--transparent .gemcrm-select__dropdown-indicator {
+  padding: 8px 8px 8px 0;
+  color: var(--gemcrm-font-color);
+  font-weight: 500;
+}
+
+.gemcrm-btn-group {
+  display: flex;
+  -moz-column-gap: 15px;
+       column-gap: 15px;
+}
+
+.gemcrm-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  font-family: var(--gemcrm-font);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  text-decoration: none;
+  background: var(--gemcrm-background);
+  color: var(--gemcrm-font-color);
+  cursor: pointer;
+  text-align: center;
+  padding: 15px;
+  border-radius: 4px;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+  text-transform: capitalize;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+.gemcrm-btn::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: -100%;
+  top: 0;
+  opacity: 0;
+  background: rgba(0, 0, 0, 0.05);
+  transition: all 0.25s cubic-bezier(0.66, 0.36, 0.17, 0.91);
+}
+.gemcrm-btn:hover::after {
+  left: 0;
+  opacity: 1;
+}
+.gemcrm-btn:hover, .gemcrm-btn:focus {
+  box-shadow: none !important;
+  outline: none !important;
+}
+.gemcrm-btn--label {
+  padding: 0 4px;
+}
+.gemcrm-btn--circle {
+  border-radius: 50%;
+}
+.gemcrm-btn--inline-block {
+  display: inline-block;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+.gemcrm-btn--inline-flex {
+  display: inline-flex;
+  padding-left: 30px;
+  padding-right: 30px;
+  -moz-column-gap: 10px;
+       column-gap: 10px;
+}
+.gemcrm-btn--bg-red, .gemcrm-btn--preset-red, .gemcrm-btn--preset-error {
+  background: var(--gemcrm-placing) !important;
+  color: #fff !important;
+}
+.gemcrm-btn--bg-red:hover, .gemcrm-btn--bg-red:focus, .gemcrm-btn--preset-red:hover, .gemcrm-btn--preset-red:focus, .gemcrm-btn--preset-error:hover, .gemcrm-btn--preset-error:focus {
+  background: var(--gemcrm-placing);
+  color: #fff;
+}
+.gemcrm-btn--bg-light-red, .gemcrm-btn--preset-light-red {
+  background: rgba(241, 91, 80, 0.15);
+  color: var(--gemcrm-placing);
+}
+.gemcrm-btn--bg-light-red .gemcrm-icon:before, .gemcrm-btn--preset-light-red .gemcrm-icon:before {
+  color: var(--gemcrm-placing);
+}
+.gemcrm-btn--bg-purple, .gemcrm-btn--preset-purple {
+  background: var(--gemcrm-primary-color);
+  color: #fff;
+}
+.gemcrm-btn--preset-purple-border {
+  background: var(--gemcrm-primary-color);
+  border: 1px solid var(--gemcrm-primary-color);
+  color: #fff;
+}
+.gemcrm-btn--bg-light-purple, .gemcrm-btn--preset-light-purple {
+  background: rgba(0, 107, 255, 0.12);
+  color: var(--gemcrm-primary-color);
+}
+.gemcrm-btn--bg-white-border, .gemcrm-btn--preset-white-border {
+  border: 2px solid var(--gemcrm-border-color);
+}
+.gemcrm-btn--bg-gray, .gemcrm-btn--preset-gray {
+  background: var(--gemcrm-gray);
+  color: #000;
+}
+.gemcrm-btn--preset-white {
+  background: #fff;
+  color: var(--gemcrm-font-color);
+}
+.gemcrm-btn--preset-transparent {
+  background: transparent;
+}
+.gemcrm-btn--preset-transparent::after {
+  background: transparent;
+}
+.gemcrm-btn--preset-transparent:hover {
+  background: transparent;
+  color: var(--gemcrm-font-color);
+}
+.gemcrm-btn--border-rounded {
+  border-radius: 4px;
+}
+.gemcrm-btn--preset-border-purple, .gemcrm-btn--border-purple {
+  background: transparent;
+  border: 1px solid var(--gemcrm-primary-color);
+  color: var(--gemcrm-font-color);
+}
+.gemcrm-btn--preset-border-purple:hover, .gemcrm-btn--border-purple:hover {
+  background: var(--gemcrm-body-background);
+}
+.gemcrm-btn--border-gray {
+  border: 1px solid var(--gemcrm-border-color);
+}
+.gemcrm-btn--border-red {
+  border: 1px solid var(--gemcrm-placing);
+}
+.gemcrm-btn--xs {
+  padding: 8px;
+  font-size: 12px;
+}
+.gemcrm-btn--sm {
+  padding: 10px 18px;
+  font-size: 12px;
+}
+.gemcrm-btn--md {
+  padding: 12px 24px;
+  font-size: 14px;
+}
+.gemcrm-btn--lg {
+  padding: 14px 26px;
+  font-size: 14px;
+}
+.gemcrm-btn--disabled {
+  color: rgba(0, 0, 0, 0.4) !important;
+  cursor: not-allowed !important;
+}
+.gemcrm-btn--disabled .gemcrm-icon::before {
+  color: rgba(0, 0, 0, 0.4) !important;
+}
+.gemcrm-btn .gemcrm-icon {
+  font-size: 14px;
+}
+.gemcrm-btn--icon-left {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.gemcrm-btn--icon-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.gemcrm-btn--icon-bottom {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+}
+.gemcrm-btn--icon-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.gemcrm-btn svg {
+  overflow: visible;
+}
+
+/*# sourceMappingURL=backend.css.map*/

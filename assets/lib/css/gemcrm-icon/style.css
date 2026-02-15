@@ -1,0 +1,563 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('fonts/icomoon.eot?2sa1bx');
+  src:  url('fonts/icomoon.eot?2sa1bx#iefix') format('embedded-opentype'),
+    url('fonts/icomoon.ttf?2sa1bx') format('truetype'),
+    url('fonts/icomoon.woff?2sa1bx') format('woff'),
+    url('fonts/icomoon.svg?2sa1bx#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="gemcrm-icon--"], [class*=" gemcrm-icon--"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.gemcrm-icon--webhook:before {
+  content: "\e980";
+}
+.gemcrm-icon--cart:before {
+  content: "\e981";
+}
+.gemcrm-icon--refresh:before {
+  content: "\e982";
+  color: #a2adb9;
+}
+.gemcrm-icon--link:before {
+  content: "\e983";
+}
+.gemcrm-icon--search-two:before {
+  content: "\e97f";
+}
+.gemcrm-icon--eye:before {
+  content: "\e97e";
+}
+.gemcrm-icon--mail-open-1:before {
+  content: "\e94c";
+}
+.gemcrm-icon--mouse-click:before {
+  content: "\e94d";
+}
+.gemcrm-icon--message-dot:before {
+  content: "\e94e";
+}
+.gemcrm-icon--mail-check1:before {
+  content: "\e960";
+}
+.gemcrm-icon--send:before {
+  content: "\e94a";
+}
+.gemcrm-icon--folder-open:before {
+  content: "\e94b";
+}
+.gemcrm-icon--upgrade:before {
+  content: "\e949";
+  color: #fff;
+}
+.gemcrm-icon--close:before {
+  content: "\e948";
+}
+.gemcrm-icon--bell:before {
+  content: "\e947";
+}
+.gemcrm-icon--down:before {
+  content: "\e906";
+}
+.gemcrm-icon--up:before {
+  content: "\e91a";
+}
+.gemcrm-icon--export:before {
+  content: "\e945";
+}
+.gemcrm-icon--copy:before {
+  content: "\e946";
+}
+.gemcrm-icon--mail-open .path1:before {
+  content: "\e912";
+  color: rgb(108, 99, 255);
+}
+.gemcrm-icon--mail-open .path2:before {
+  content: "\e915";
+  margin-left: -1.154296875em;
+  color: rgb(63, 61, 86);
+}
+.gemcrm-icon--mail-open .path3:before {
+  content: "\e91b";
+  margin-left: -1.154296875em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--mail-open .path4:before {
+  content: "\e926";
+  margin-left: -1.154296875em;
+  color: rgb(63, 61, 86);
+}
+.gemcrm-icon--mail-open .path5:before {
+  content: "\e927";
+  margin-left: -1.154296875em;
+  color: rgb(63, 61, 86);
+}
+.gemcrm-icon--mail-open .path6:before {
+  content: "\e928";
+  margin-left: -1.154296875em;
+  color: rgb(108, 99, 255);
+}
+.gemcrm-icon--mail-open .path7:before {
+  content: "\e929";
+  margin-left: -1.154296875em;
+  color: rgb(230, 230, 230);
+}
+.gemcrm-icon--mail-open .path8:before {
+  content: "\e942";
+  margin-left: -1.154296875em;
+  color: rgb(108, 99, 255);
+}
+.gemcrm-icon--mail-open .path9:before {
+  content: "\e943";
+  margin-left: -1.154296875em;
+  color: rgb(230, 230, 230);
+}
+.gemcrm-icon--mail-open .path10:before {
+  content: "\e944";
+  margin-left: -1.154296875em;
+  color: rgb(230, 230, 230);
+}
+.gemcrm-icon--gemcrm-logo-blue .path1:before {
+  content: "\e94f";
+  color: rgb(0, 107, 255);
+  opacity: 0.62;
+}
+.gemcrm-icon--gemcrm-logo-blue .path2:before {
+  content: "\e950";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--clock:before {
+  content: "\e951";
+}
+.gemcrm-icon--email-boxed .path1:before {
+  content: "\e952";
+  color: rgb(63, 61, 86);
+}
+.gemcrm-icon--email-boxed .path2:before {
+  content: "\e953";
+  margin-left: -0.744140625em;
+  color: rgb(108, 99, 255);
+}
+.gemcrm-icon--email-boxed .path3:before {
+  content: "\e954";
+  margin-left: -0.744140625em;
+  color: rgb(214, 214, 227);
+}
+.gemcrm-icon--email-boxed .path4:before {
+  content: "\e955";
+  margin-left: -0.744140625em;
+  color: rgb(108, 99, 255);
+}
+.gemcrm-icon--email-boxed .path5:before {
+  content: "\e963";
+  margin-left: -0.744140625em;
+  color: rgb(63, 61, 86);
+}
+.gemcrm-icon--email-boxed .path6:before {
+  content: "\e96a";
+  margin-left: -0.744140625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--email-boxed .path7:before {
+  content: "\e96e";
+  margin-left: -0.744140625em;
+  color: rgb(108, 99, 255);
+}
+.gemcrm-icon--email-boxed .path8:before {
+  content: "\e96f";
+  margin-left: -0.744140625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--mail-dobule .path1:before {
+  content: "\e970";
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--mail-dobule .path2:before {
+  content: "\e971";
+  margin-left: -1.53515625em;
+  color: rgb(0, 107, 255);
+}
+.gemcrm-icon--mail-dobule .path3:before {
+  content: "\e972";
+  margin-left: -1.53515625em;
+  color: rgb(205, 236, 255);
+}
+.gemcrm-icon--mail-dobule .path4:before {
+  content: "\e973";
+  margin-left: -1.53515625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--mail-dobule .path5:before {
+  content: "\e974";
+  margin-left: -1.53515625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--mail-dobule .path6:before {
+  content: "\e975";
+  margin-left: -1.53515625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--mail-dobule .path7:before {
+  content: "\e976";
+  margin-left: -1.53515625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--mail-dobule .path8:before {
+  content: "\e977";
+  margin-left: -1.53515625em;
+  color: rgb(108, 99, 255);
+}
+.gemcrm-icon--mail-dobule .path9:before {
+  content: "\e978";
+  margin-left: -1.53515625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--mail-dobule .path10:before {
+  content: "\e979";
+  margin-left: -1.53515625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--mail-dobule .path11:before {
+  content: "\e97a";
+  margin-left: -1.53515625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--mail-dobule .path12:before {
+  content: "\e97b";
+  margin-left: -1.53515625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--mail-dobule .path13:before {
+  content: "\e97c";
+  margin-left: -1.53515625em;
+  color: rgb(0, 107, 255);
+}
+.gemcrm-icon--compare:before {
+  content: "\e908";
+}
+.gemcrm-icon--grip:before {
+  content: "\e909";
+}
+.gemcrm-icon--simple-box .path1:before {
+  content: "\e90a";
+  color: rgb(63, 61, 86);
+}
+.gemcrm-icon--simple-box .path2:before {
+  content: "\e90b";
+  margin-left: -0.744140625em;
+  color: rgb(108, 99, 255);
+}
+.gemcrm-icon--simple-box .path3:before {
+  content: "\e90c";
+  margin-left: -0.744140625em;
+  color: rgb(214, 214, 227);
+}
+.gemcrm-icon--simple-box .path4:before {
+  content: "\e90d";
+  margin-left: -0.744140625em;
+  color: rgb(108, 99, 255);
+}
+.gemcrm-icon--simple-box .path5:before {
+  content: "\e90e";
+  margin-left: -0.744140625em;
+  color: rgb(63, 61, 86);
+}
+.gemcrm-icon--simple-box .path6:before {
+  content: "\e90f";
+  margin-left: -0.744140625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--simple-box .path7:before {
+  content: "\e910";
+  margin-left: -0.744140625em;
+  color: rgb(108, 99, 255);
+}
+.gemcrm-icon--simple-box .path8:before {
+  content: "\e911";
+  margin-left: -0.744140625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--import:before {
+  content: "\e913";
+}
+.gemcrm-icon--list-check:before {
+  content: "\e914";
+}
+.gemcrm-icon--list:before {
+  content: "\e916";
+}
+.gemcrm-icon--mail-1:before {
+  content: "\e917";
+}
+.gemcrm-icon--mail-check-1:before {
+  content: "\e918";
+}
+.gemcrm-icon--minus:before {
+  content: "\e919";
+  color: #e2483d;
+}
+.gemcrm-icon--plus:before {
+  content: "\e91c";
+}
+.gemcrm-icon--repeat-2:before {
+  content: "\e91d";
+  color: #006bff;
+}
+.gemcrm-icon--required:before {
+  content: "\e91e";
+}
+.gemcrm-icon--search:before {
+  content: "\e91f";
+}
+.gemcrm-icon--settings:before {
+  content: "\e920";
+}
+.gemcrm-icon--shield-check:before {
+  content: "\e921";
+  color: #006bff;
+}
+.gemcrm-icon--square-activity:before {
+  content: "\e922";
+}
+.gemcrm-icon--square-equal:before {
+  content: "\e923";
+}
+.gemcrm-icon--tag:before {
+  content: "\e924";
+}
+.gemcrm-icon--tags:before {
+  content: "\e925";
+}
+.gemcrm-icon--trash-two:before {
+  content: "\e92a";
+  color: #e2483d;
+}
+.gemcrm-icon--newsletter .path1:before {
+  content: "\e92b";
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--newsletter .path2:before {
+  content: "\e92c";
+  margin-left: -1.53515625em;
+  color: rgb(0, 107, 255);
+}
+.gemcrm-icon--newsletter .path3:before {
+  content: "\e92d";
+  margin-left: -1.53515625em;
+  color: rgb(205, 236, 255);
+}
+.gemcrm-icon--newsletter .path4:before {
+  content: "\e92e";
+  margin-left: -1.53515625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--newsletter .path5:before {
+  content: "\e92f";
+  margin-left: -1.53515625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--newsletter .path6:before {
+  content: "\e930";
+  margin-left: -1.53515625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--newsletter .path7:before {
+  content: "\e931";
+  margin-left: -1.53515625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--newsletter .path8:before {
+  content: "\e932";
+  margin-left: -1.53515625em;
+  color: rgb(108, 99, 255);
+}
+.gemcrm-icon--newsletter .path9:before {
+  content: "\e933";
+  margin-left: -1.53515625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--newsletter .path10:before {
+  content: "\e934";
+  margin-left: -1.53515625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--newsletter .path11:before {
+  content: "\e935";
+  margin-left: -1.53515625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--newsletter .path12:before {
+  content: "\e936";
+  margin-left: -1.53515625em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--newsletter .path13:before {
+  content: "\e937";
+  margin-left: -1.53515625em;
+  color: rgb(0, 107, 255);
+}
+.gemcrm-icon--opened_mail .path1:before {
+  content: "\e938";
+  color: rgb(108, 99, 255);
+}
+.gemcrm-icon--opened_mail .path2:before {
+  content: "\e939";
+  margin-left: -1.154296875em;
+  color: rgb(63, 61, 86);
+}
+.gemcrm-icon--opened_mail .path3:before {
+  content: "\e93a";
+  margin-left: -1.154296875em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--opened_mail .path4:before {
+  content: "\e93b";
+  margin-left: -1.154296875em;
+  color: rgb(63, 61, 86);
+}
+.gemcrm-icon--opened_mail .path5:before {
+  content: "\e93c";
+  margin-left: -1.154296875em;
+  color: rgb(63, 61, 86);
+}
+.gemcrm-icon--opened_mail .path6:before {
+  content: "\e93d";
+  margin-left: -1.154296875em;
+  color: rgb(108, 99, 255);
+}
+.gemcrm-icon--opened_mail .path7:before {
+  content: "\e93e";
+  margin-left: -1.154296875em;
+  color: rgb(230, 230, 230);
+}
+.gemcrm-icon--opened_mail .path8:before {
+  content: "\e93f";
+  margin-left: -1.154296875em;
+  color: rgb(108, 99, 255);
+}
+.gemcrm-icon--opened_mail .path9:before {
+  content: "\e940";
+  margin-left: -1.154296875em;
+  color: rgb(230, 230, 230);
+}
+.gemcrm-icon--opened_mail .path10:before {
+  content: "\e941";
+  margin-left: -1.154296875em;
+  color: rgb(230, 230, 230);
+}
+.gemcrm-icon--user-check:before {
+  content: "\e956";
+  color: #006bff;
+}
+.gemcrm-icon--user-minus:before {
+  content: "\e957";
+  color: #006bff;
+}
+.gemcrm-icon--user-round:before {
+  content: "\e958";
+  color: #006bff;
+}
+.gemcrm-icon--cross:before {
+  content: "\e959";
+  color: #e2483d;
+}
+.gemcrm-icon--gemcrm-logo .path1:before {
+  content: "\e95a";
+  color: rgb(0, 107, 255);
+  opacity: 0.62;
+}
+.gemcrm-icon--gemcrm-logo .path2:before {
+  content: "\e95b";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.gemcrm-icon--activity:before {
+  content: "\e95c";
+}
+.gemcrm-icon--arrow-left:before {
+  content: "\e95d";
+}
+.gemcrm-icon--briefcase-business:before {
+  content: "\e95e";
+}
+.gemcrm-icon--calendar-days:before {
+  content: "\e95f";
+}
+.gemcrm-icon--chart-bar-big:before {
+  content: "\e961";
+}
+.gemcrm-icon--chevron-down:before {
+  content: "\e962";
+  color: #006bff;
+}
+.gemcrm-icon--chevron-left-1:before {
+  content: "\e964";
+  color: #006bff;
+}
+.gemcrm-icon--chevron-left:before {
+  content: "\e965";
+}
+.gemcrm-icon--chevron-right:before {
+  content: "\e966";
+}
+.gemcrm-icon--circle-plus:before {
+  content: "\e967";
+  color: #006bff;
+}
+.gemcrm-icon--columns:before {
+  content: "\e968";
+}
+.gemcrm-icon--contact:before {
+  content: "\e969";
+}
+.gemcrm-icon--three-dots:before {
+  content: "\e96b";
+}
+.gemcrm-icon--vertical-dots:before {
+  content: "\e96c";
+}
+.gemcrm-icon--file-text:before {
+  content: "\e96d";
+  color: #fff;
+}
+.gemcrm-icon--gift:before {
+  content: "\e97d";
+}
+.gemcrm-icon--edit:before {
+  content: "\e907";
+}
+.gemcrm-icon--general:before {
+  content: "\e900";
+}
+.gemcrm-icon--compliance:before {
+  content: "\e901";
+}
+.gemcrm-icon--mail-check:before {
+  content: "\e902";
+}
+.gemcrm-icon--custom-fields:before {
+  content: "\e903";
+}
+.gemcrm-icon--mail:before {
+  content: "\e904";
+}
+.gemcrm-icon--business:before {
+  content: "\e905";
+}

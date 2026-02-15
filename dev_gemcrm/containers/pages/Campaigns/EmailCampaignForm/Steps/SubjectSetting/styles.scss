@@ -1,0 +1,10 @@
+.role-switch {
+  [data-part="label"] {
+    color: #555;
+    transition: color .2s ease;
+  }
+
+  &[data-state="checked"] [data-part="label"] {
+    color: var(--gemcrm-font-color);
+  }
+}

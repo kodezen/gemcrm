@@ -1,0 +1,12 @@
+.gemcrm-link {
+  outline: none !important;
+  box-shadow: none !important;
+  border: none !important;
+
+  &:focus,
+  &:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+}
